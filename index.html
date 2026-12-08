@@ -1,0 +1,2595 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عاملیت بدنمند کودک و سازمان فضایی محیط‌های آموزشی: بازخوانی پدیدارشناختی تجربه پناهگاه</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-main: #F6F1EA;
+    --bg-card: #FFFDF9;
+    --bg-soft: #EDE4D8;
+    --nescafe-light: #DFD1C0;
+    --nescafe: #B5997E;
+    --nescafe-dark: #7E644C;
+    --celadon-light: #DCE6DE;
+    --celadon: #7FA08B;
+    --celadon-deep: #4A6D58;
+    --celadon-dark: #2F4B3B;
+    --text-main: #2A2521;
+    --text-muted: #62584F;
+    --border-soft: rgba(126, 100, 76, 0.18);
+    --shadow-card: 0 10px 30px rgba(62, 50, 39, 0.06);
+    --radius-lg: 20px;
+    --radius-md: 14px;
+    --radius-sm: 10px;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    line-height: 1.85;
+    font-size: 15.5px;
+    overflow-x: hidden;
+  }
+
+  .ltr {
+    direction: ltr;
+    unicode-bidi: embed;
+    font-family: 'Inter', 'Vazirmatn', sans-serif;
+  }
+
+  /* Navigation */
+  .top-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(246, 241, 234, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-soft);
+    padding: 10px 24px;
+  }
+
+  .nav-inner {
+    max-width: 1320px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .brand-badge {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    color: var(--celadon-dark);
+    font-size: 14px;
+  }
+
+  .brand-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--celadon-deep), var(--nescafe));
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .nav-links a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 999px;
+    transition: all 0.2s ease;
+  }
+
+  .nav-links a:hover, .nav-links a.active {
+    background: var(--celadon-deep);
+    color: #fff;
+  }
+
+  /* Hero */
+  .hero {
+    max-width: 1320px;
+    margin: 28px auto 16px;
+    padding: 0 24px;
+  }
+
+  .hero-box {
+    background: linear-gradient(135deg, #FFFDF9 0%, #EFE6DA 55%, #DFEAE2 100%);
+    border: 1px solid var(--border-soft);
+    border-radius: 26px;
+    padding: 44px 42px;
+    box-shadow: var(--shadow-card);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--celadon-light);
+    color: var(--celadon-dark);
+    border: 1px solid rgba(74, 109, 88, 0.25);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 18px;
+  }
+
+  .hero h1 {
+    font-size: clamp(22px, 3vw, 32px);
+    font-weight: 800;
+    color: var(--celadon-dark);
+    line-height: 1.45;
+    margin-bottom: 16px;
+    max-width: 980px;
+  }
+
+  .hero-lead {
+    font-size: 16px;
+    color: var(--text-muted);
+    max-width: 920px;
+    margin-bottom: 26px;
+  }
+
+  .hero-metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 14px;
+    margin-top: 16px;
+  }
+
+  .metric-pill {
+    background: rgba(255, 253, 249, 0.85);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    padding: 14px 16px;
+  }
+
+  .metric-pill .num {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--celadon-deep);
+    display: block;
+  }
+
+  .metric-pill .lbl {
+    font-size: 12.5px;
+    color: var(--text-muted);
+  }
+
+  /* Container & Sections */
+  .container {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 12px 24px 60px;
+  }
+
+  section.research-section {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-lg);
+    padding: 34px 36px;
+    margin-bottom: 28px;
+    box-shadow: var(--shadow-card);
+  }
+
+  .section-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    border-bottom: 2px solid var(--bg-soft);
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+  }
+
+  .sec-num {
+    display: inline-block;
+    background: var(--nescafe);
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 3px 12px;
+    border-radius: 999px;
+    margin-bottom: 6px;
+  }
+
+  .section-header h2 {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--celadon-dark);
+  }
+
+  .section-sub {
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+
+  h3 {
+    font-size: 17.5px;
+    font-weight: 700;
+    color: var(--nescafe-dark);
+    margin: 22px 0 10px;
+  }
+
+  p {
+    margin-bottom: 14px;
+    text-align: justify;
+  }
+
+  .cite {
+    color: var(--celadon-deep);
+    font-weight: 600;
+    font-size: 14px;
+  }
+
+  /* Visual Gallery Strip */
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 18px;
+    margin: 22px 0;
+  }
+
+  .photo-card {
+    background: var(--bg-main);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .photo-card img {
+    width: 100%;
+    height: 195px;
+    object-fit: cover;
+    display: block;
+  }
+
+  .photo-card figcaption {
+    padding: 12px 14px;
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  .photo-card strong {
+    color: var(--celadon-dark);
+    display: block;
+    margin-bottom: 3px;
+  }
+
+  /* Two-column Cards */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 18px;
+    margin: 16px 0;
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    margin: 16px 0;
+  }
+
+  .info-box {
+    background: var(--bg-main);
+    border: 1px solid var(--border-soft);
+    border-right: 4px solid var(--celadon-deep);
+    border-radius: var(--radius-md);
+    padding: 18px 20px;
+  }
+
+  .info-box.nescafe-accent {
+    border-right-color: var(--nescafe-dark);
+  }
+
+  .info-box h4 {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--celadon-dark);
+    margin-bottom: 8px;
+  }
+
+  /* Diagram Frames */
+  .diagram-wrapper {
+    background: linear-gradient(180deg, #FAF6F0 0%, #F3ECE2 100%);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    padding: 20px;
+    margin-top: 22px;
+  }
+
+  .diagram-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--nescafe-dark);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .diagram-wrapper svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+
+  /* Tables */
+  .table-controls {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+    align-items: center;
+  }
+
+  .search-input {
+    flex: 1;
+    min-width: 240px;
+    padding: 10px 14px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--nescafe);
+    background: #fff;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--text-main);
+  }
+
+  .filter-btn {
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--border-soft);
+    background: var(--bg-main);
+    color: var(--text-muted);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .filter-btn.active, .filter-btn:hover {
+    background: var(--celadon-deep);
+    color: #fff;
+    border-color: var(--celadon-deep);
+  }
+
+  .table-scroll {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    background: #fff;
+  }
+
+  thead th {
+    background: var(--celadon-dark);
+    color: #fff;
+    font-weight: 600;
+    text-align: right;
+    padding: 12px 14px;
+    white-space: nowrap;
+  }
+
+  tbody td {
+    padding: 11px 14px;
+    border-bottom: 1px solid var(--bg-soft);
+    vertical-align: top;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #FAF7F2;
+  }
+
+  tbody tr:hover {
+    background: var(--celadon-light);
+  }
+
+  .badge-type {
+    display: inline-block;
+    padding: 2px 9px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 600;
+    background: var(--bg-soft);
+    color: var(--nescafe-dark);
+  }
+
+  .badge-type.en {
+    background: var(--celadon-light);
+    color: var(--celadon-dark);
+  }
+
+  .badge-type.thesis {
+    background: #EFE0D1;
+    color: #6B4D33;
+  }
+
+  .badge-type.book {
+    background: #E2E7EC;
+    color: #35495E;
+  }
+
+  /* Interactive Citation Network */
+  .network-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 18px;
+    align-items: stretch;
+  }
+
+  @media (max-width: 900px) {
+    .network-layout {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .node-detail-panel {
+    background: var(--bg-main);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .graph-node {
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+
+  .graph-node:hover circle {
+    stroke: var(--nescafe-dark);
+    stroke-width: 3.5px;
+  }
+
+  /* Question & Goal cards */
+  .qg-box {
+    background: linear-gradient(135deg, #EFF5F0 0%, #F9F4ED 100%);
+    border: 1px solid rgba(74, 109, 88, 0.25);
+    border-radius: var(--radius-md);
+    padding: 20px;
+    margin-bottom: 16px;
+  }
+
+  .sub-list {
+    list-style: none;
+    display: grid;
+    gap: 10px;
+  }
+
+  .sub-list li {
+    background: var(--bg-main);
+    border: 1px solid var(--border-soft);
+    padding: 12px 16px;
+    border-radius: var(--radius-sm);
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+  }
+
+  .sub-list li span.idx {
+    background: var(--celadon-deep);
+    color: #fff;
+    font-weight: 700;
+    font-size: 12px;
+    min-width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* References */
+  .ref-list {
+    list-style: none;
+    display: grid;
+    gap: 10px;
+    font-size: 13.5px;
+  }
+
+  .ref-list li {
+    padding: 10px 14px;
+    background: var(--bg-main);
+    border-radius: var(--radius-sm);
+    border-right: 3px solid var(--nescafe);
+    direction: ltr;
+    text-align: left;
+    font-family: 'Inter', 'Vazirmatn', sans-serif;
+  }
+
+  .ref-list li.fa-ref {
+    direction: rtl;
+    text-align: right;
+    font-family: 'Vazirmatn', sans-serif;
+    border-right-color: var(--celadon-deep);
+  }
+
+  footer.site-footer {
+    text-align: center;
+    padding: 26px 20px;
+    color: var(--text-muted);
+    font-size: 13px;
+    border-top: 1px solid var(--border-soft);
+    background: var(--bg-card);
+  }
+
+  @media (max-width: 700px) {
+    section.research-section {
+      padding: 22px 18px;
+    }
+    .hero-box {
+      padding: 26px 20px;
+    }
+  }
+
+  /* ===== Added Visuals: Figures, Diagrams, Lightbox & Responsive Rules ===== */
+  .ai-conceptual-note {
+    display: block;
+    font-size: 11.5px;
+    color: var(--text-muted);
+    opacity: 0.86;
+    margin-top: 6px;
+    font-weight: 400;
+  }
+
+  .figure-block {
+    background: var(--bg-main);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(62, 50, 39, 0.06);
+    margin: 22px 0;
+  }
+
+  .figure-block img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+  }
+
+  .figure-block.landscape img {
+    max-height: 520px;
+    object-fit: cover;
+  }
+
+  .figure-block figcaption {
+    padding: 13px 16px;
+    font-size: 13.5px;
+    color: var(--text-main);
+    line-height: 1.7;
+    background: var(--bg-main);
+    border-top: 1px solid var(--border-soft);
+  }
+
+  .figure-block figcaption strong {
+    color: var(--celadon-dark);
+  }
+
+  .text-with-portrait {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    margin: 18px 0;
+  }
+
+  .text-with-portrait .text-col {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .figure-block.portrait {
+    flex: 0 0 46%;
+    max-width: 46%;
+    margin: 0;
+  }
+
+  .figure-block.portrait img {
+    max-height: 560px;
+    object-fit: cover;
+  }
+
+  .comparison-wrapper {
+    background: var(--bg-soft);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    padding: 18px;
+    margin: 22px 0;
+  }
+
+  .comparison-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--celadon-dark);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .comparison-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .comparison-grid .figure-block {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .comparison-grid .figure-block img {
+    height: 210px;
+    object-fit: cover;
+  }
+
+  .comparison-grid .figure-block figcaption {
+    flex: 1;
+    font-size: 12.5px;
+  }
+
+  /* Research Diagram Cards (A-E) */
+  .research-diagram-card {
+    background: linear-gradient(180deg, #FAF6F0 0%, #F3ECE2 100%);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    padding: 20px;
+    margin: 24px 0;
+    box-shadow: 0 6px 20px rgba(62, 50, 39, 0.06);
+  }
+
+  .research-diagram-card.featured-framework {
+    border: 2px solid var(--celadon-deep);
+    background: linear-gradient(180deg, #F2F7F3 0%, #FAF6F0 100%);
+    padding: 26px;
+    box-shadow: 0 12px 32px rgba(47, 75, 59, 0.12);
+  }
+
+  .featured-subtitle {
+    display: inline-block;
+    background: var(--celadon-deep);
+    color: #fff;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+
+  .diagram-img-wrap {
+    position: relative;
+    background: #FFFDF9;
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-sm);
+    padding: 12px;
+    cursor: zoom-in;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  .diagram-img-wrap:hover {
+    border-color: var(--celadon-deep);
+    box-shadow: 0 8px 22px rgba(47, 75, 59, 0.1);
+  }
+
+  .diagram-img-wrap img {
+    width: 100%;
+    height: auto;
+    max-height: 620px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    border-radius: 6px;
+  }
+
+  .featured-framework .diagram-img-wrap img {
+    max-height: 780px;
+  }
+
+  .zoom-hint {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--celadon-deep);
+    font-weight: 600;
+  }
+
+  .diagram-desc {
+    margin-top: 12px;
+    font-size: 13.5px;
+    color: var(--text-main);
+    line-height: 1.75;
+    text-align: justify;
+  }
+
+  .anchor-jump-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    background: var(--celadon-light);
+    color: var(--celadon-dark);
+    border: 1px solid var(--celadon);
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-top: 8px;
+    transition: all 0.2s ease;
+  }
+
+  .anchor-jump-btn:hover {
+    background: var(--celadon-deep);
+    color: #fff;
+  }
+
+  /* Missing Image Placeholder */
+  .img-placeholder-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 200px;
+    padding: 24px;
+    background: var(--bg-soft);
+    border: 2px dashed var(--nescafe);
+    border-radius: var(--radius-sm);
+    color: var(--nescafe-dark);
+    text-align: center;
+    font-size: 13px;
+    gap: 6px;
+  }
+
+  /* Lightbox Modal */
+  .lightbox-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(24, 20, 17, 0.88);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .lightbox-overlay.open {
+    display: flex;
+  }
+
+  .lightbox-dialog {
+    position: relative;
+    max-width: 94vw;
+    max-height: 92vh;
+    background: var(--bg-card);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .lightbox-close {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: none;
+    background: var(--celadon-dark);
+    color: #fff;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+  }
+
+  .lightbox-close:hover {
+    background: var(--nescafe-dark);
+  }
+
+  .lightbox-dialog img {
+    max-width: 88vw;
+    max-height: 76vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+    display: block;
+  }
+
+  .lightbox-caption {
+    margin-top: 10px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--celadon-dark);
+    text-align: center;
+  }
+
+  /* Figure & Diagram Index */
+  .figure-index-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+    margin-top: 14px;
+  }
+
+  .figure-index-box {
+    background: var(--bg-main);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    padding: 16px 18px;
+  }
+
+  .figure-index-box h4 {
+    font-size: 15px;
+    color: var(--celadon-dark);
+    margin-bottom: 10px;
+  }
+
+  .figure-index-list {
+    list-style: none;
+    display: grid;
+    gap: 8px;
+    font-size: 13px;
+  }
+
+  .figure-index-list a {
+    text-decoration: none;
+    color: var(--text-main);
+    display: block;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    transition: all 0.15s ease;
+  }
+
+  .figure-index-list a:hover {
+    border-color: var(--celadon-deep);
+    color: var(--celadon-dark);
+    background: var(--celadon-light);
+  }
+
+  @media (max-width: 820px) {
+    .text-with-portrait {
+      flex-direction: column;
+    }
+    .figure-block.portrait {
+      flex: 1 1 100%;
+      max-width: 100%;
+      width: 100%;
+    }
+    .comparison-grid {
+      grid-template-columns: 1fr;
+    }
+    .research-diagram-card,
+    .research-diagram-card.featured-framework {
+      padding: 14px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<nav class="top-nav">
+  <div class="nav-inner">
+    <div class="brand-badge">
+      <span class="brand-dot"></span>
+      <span>چارچوب پدیدارشناختی عاملیت بدنمند کودک و تجربه پناهگاه</span>
+    </div>
+    <div class="nav-links">
+      <a href="#sec-topic">۱. انتخاب موضوع</a>
+      <a href="#sec-foundations">۲. مقالات پایه</a>
+      <a href="#sec-problem">۳. بیان مسئله</a>
+      <a href="#sec-significance">۴. اهمیت و ضرورت</a>
+      <a href="#sec-questions">۵. پرسش و هدف</a>
+      <a href="#sec-background">۶. پیشینه و جدول جامع</a>
+      <a href="#sec-master-diagram">۷. دیاگرام جامع</a>
+      <a href="#sec-litmaps">۸. نگاشت استنادی</a>
+      <a href="#sec-trends">۹. روند و نوآوری</a>
+      <a href="#sec-ai-tools">۱۰. کاربرد ابزارهای هوش مصنوعی</a>
+      <a href="#sec-references">۱۱. منابع</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-box">
+    <div class="hero-tag">پژوهش معماری کودک‌محور • پدیدارشناسی بدنمند، قابلیت‌های محیطی و سازمان توپولوژیک فضا</div>
+    <h1>عاملیت بدنمند کودک و سازمان فضایی محیط‌های آموزشی: بازخوانی پدیدارشناختی تجربه پناهگاه</h1>
+    <p class="hero-lead">
+      این پژوهش به واکاوی این پرسش بنیادین می‌پردازد که چگونه کودکان ۷ تا ۱۲ ساله در فضاهای آموزشی (کلاس، راهرو، پله، آستانه‌ها و لبه‌های حیاط) از رهگذر ادراک بدنمند و کنش‌وری فضایی خود، روابط توپولوژیک محیط را تجربه و بازسازمان‌دهی می‌کنند تا مکانی را به‌مثابه «پناهگاه» تشخیص دهند یا پدید آورند.
+    </p>
+    <div class="hero-metrics">
+      <div class="metric-pill">
+        <span class="num">۷ تا ۱۲ سال</span>
+        <span class="lbl">گروه سنی هدف در فضاهای آموزشی دبستان</span>
+      </div>
+      <div class="metric-pill">
+        <span class="num">۵ محور نظری</span>
+        <span class="lbl">مرلوپونتی، گیبسون، پیاژه، هیلیر و اپلتون</span>
+      </div>
+      <div class="metric-pill">
+        <span class="num">۸۹ منبع</span>
+        <span class="lbl">مقالات فارسی و لاتین، کتاب‌ها و پایان‌نامه‌ها</span>
+      </div>
+      <div class="metric-pill">
+        <span class="num">۳۴ کاربرد AI</span>
+        <span class="lbl">مستندسازی شفاف مراحل پژوهش با هوش مصنوعی</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- SECTION 1: TOPIC SELECTION -->
+  <section id="sec-topic" class="research-section">
+    <div class="section-header">
+      <div>
+        <span class="sec-num">بخش اول</span>
+        <h2>منطق انتخاب موضوع و چرخش پارادایمی در معماری کودک</h2>
+      </div>
+      <span class="section-sub">از «کالبد از پیش ساخته‌شده» به «رابطه زیسته و عاملیت بدنمند کودک»</span>
+    </div>
+
+    <p>
+      در رویکردهای متعارف طراحی محیط‌های آموزشی و فضاهای کودک، «پناهگاه» یا «گوشه آرام» غالباً به‌مثابه یک محصول کالبدی ایستا و از پیش تعیین‌شده در برنامه فیزیکی تعریف می‌شود؛ محفظه‌ای کوچک یا طاقچه‌ای بسته که طراح بزرگسال برای تأمین نیاز کودک به امنیت در نقشه جانمایی می‌کند. بااین‌حال، شواهد میدانی و پژوهش‌های معاصر نشان می‌دهند که کودکان مصرف‌کنندگان منفعل فضا نیستند، بلکه از طریق حرکت، لمس، تغییر چیدمان و بازتعریف مرزها، فضا را در لحظه زیست و بازآفرینی می‌کنند <span class="cite">(Wenger et al., 2024; Green, 2018)</span>.
+    </p>
+    <p>
+      انتخاب موضوع <strong>«تحلیل پدیدارشناختی ادراک بدنمند و عاملیت کودک در تجربه و بازسازمان‌دهی روابط توپولوژیک محیط برای تشخیص و پدیدآوردن پناهگاه»</strong> بر این شکاف بنیادین استوار است که چرا یک گوشه کالبدی که بزرگسال آن را دنج می‌پندارد ممکن است از سوی کودک نادیده گرفته شود، در حالی که یک فضای میانی، زیر پله یا لبه کم‌نظارت حیاط در جریان کنش بدنمند کودک به پناهگاهی معنادار تبدیل می‌شود <span class="cite">(Aminpour et al., 2020; Merleau-Ponty, 2012)</span>.
+    </p>
+
+    <!-- <div class="gallery-grid">
+      <figure class="photo-card">
+        <img src="assets/images/fig1-threshold-alcove.jpg" alt="آستانه و طاقچه چوبی در فضای آموزشی">
+        <figcaption>
+          <strong>۱. آستانه و مکث بدنمند</strong>
+          تغییر تراز و قاب چوبی به‌مثابه دعوت به ورود، مکث و تنظیم فاصله با جمع کلاس.
+        </figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img src="assets/images/fig2-niche-construction.jpg" alt="ساخت نیچ و بازسازمان‌دهی مرز توسط کودکان">
+        <figcaption>
+          <strong>۲. ساخت نیچ و بازسازمان‌دهی مرز</strong>
+          به‌کارگیری عناصر منعطف توسط کودکان برای تعریف محدوده درون و بیرون.
+        </figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img src="assets/images/fig3-stair-refuge.jpg" alt="پناهگاه زیر پله در مدرسه">
+        <figcaption>
+          <strong>۳. فضاهای میانی و زیر پله</strong>
+          پتانسیل هندسه غیرمتعارف و مقیاس کودکانه برای پدیدآوردن خلوت انتخابی.
+        </figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img src="assets/images/fig4-inbetween-space.jpg" alt="پیوستگی درون و بیرون در فضای آموزشی">
+        <figcaption>
+          <strong>۴. پیوستگی توپولوژیک درون و بیرون</strong>
+          تعادل میان دیدپذیری (چشم‌انداز) و محصوریت (پناه) در مرز کلاس و حیاط.
+        </figcaption>
+      </figure>
+    </div> -->
+
+    <figure id="fig-5" class="figure-block landscape">
+      <img src="assets/images/img-hideout-natural.jpg" alt="کودک در پناهگاه ساخته‌شده با شاخه، پارچه و سنگ میان بوته‌ها" loading="lazy" onerror="handleImgError(this, 'img-hideout-natural.jpg')">
+      <figcaption>
+        <strong>شکل ۵. پناهگاه ساخته‌شده با دست کودک —</strong>
+        شاخه، پارچه و سنگ‌ها نشان می‌دهند پناهگاه محصول عاملیت کودک است، نه کالبد از پیش‌ساخته (ساخت نیچ؛ Wenger et al., 2024).
+        <span class="ai-conceptual-note">تصویر مفهومی (تولیدشده با هوش مصنوعی)، نه داده میدانی</span>
+      </figcaption>
+    </figure>
+
+    <div class="grid-3">
+      <div class="info-box">
+        <h4>۱. تغییر نگاه به کودک</h4>
+        <p>گذار از تلقی کودک به‌عنوان «کاربر کوچک‌شده بزرگسال» به «کنشگر فضایی» که با بدن زیسته خود امکان‌های عمل محیط را کشف و فعال می‌کند.</p>
+      </div>
+      <div class="info-box nescafe-accent">
+        <h4>۲. بازتعریف پناهگاه</h4>
+        <p>پناهگاه نه یک شیء معماری ثابت، بلکه کیفیتی رابطه‌ای و موقعیتی است که در لحظه جفت‌شدگی ادراک، حرکت و مرزهای فضایی پدید می‌آید.</p>
+      </div>
+      <div class="info-box">
+        <h4>۳. تمرکز بر بازه ۷ تا ۱۲ سال</h4>
+        <p>پرکردن خلأ پژوهشی میان مطالعات پیش‌دبستانی و محیط‌های بزرگسال، در دوره‌ای که قلمرو حرکتی کودک در مدرسه گسترش می‌یابد.</p>
+      </div>
+    </div>
+
+    <div class="diagram-wrapper">
+      <div class="diagram-title">
+        <span>دیاگرام ۱-۱: منطق شکل‌گیری و چرخش پارادایمی در انتخاب موضوع پژوهش</span>
+        <span class="badge-type en">Conceptual Genesis Diagram</span>
+      </div>
+      <svg viewBox="0 0 960 270" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#4A6D58"/>
+          </marker>
+        </defs>
+        <!-- Left Box: Traditional View -->
+        <rect x="650" y="30" width="280" height="205" rx="16" fill="#EFE6DA" stroke="#B5997E" stroke-width="1.5"/>
+        <text x="790" y="62" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="14" fill="#7E644C">رویکرد سنتی طراحی فضای کودک</text>
+        <line x1="675" y1="75" x2="905" y2="75" stroke="#D2C1AE"/>
+        <text x="790" y="102" text-anchor="middle" font-family="Vazirmatn" font-size="12.5" fill="#2A2521">• پناهگاه = محفظه کالبدی از پیش ساخته‌شده</text>
+        <text x="790" y="130" text-anchor="middle" font-family="Vazirmatn" font-size="12.5" fill="#2A2521">• تقلیل فضا به هندسه اقلیدسی و متر و معیار</text>
+        <text x="790" y="158" text-anchor="middle" font-family="Vazirmatn" font-size="12.5" fill="#2A2521">• کودک = دریافت‌کننده منفعل برنامه فیزیکی</text>
+        <text x="790" y="186" text-anchor="middle" font-family="Vazirmatn" font-size="12.5" fill="#2A2521">• ناهم‌خوانی میان قصد طراح و رفتار واقعی</text>
+
+        <!-- Center Catalyst -->
+        <rect x="355" y="45" width="245" height="175" rx="18" fill="#4A6D58"/>
+        <text x="477" y="78" text-anchor="middle" font-family="Vazirmatn" font-weight="800" font-size="14" fill="#FFFFFF">نقطه تلاقی چهار حوزه بنیادین</text>
+        <text x="477" y="108" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#E6F0E9">۱. بدن زیسته و قصدآمیزی حرکتی (مرلوپونتی)</text>
+        <text x="477" y="132" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#E6F0E9">۲. قابلیت‌های محیطی و ساخت نیچ (گیبسون)</text>
+        <text x="477" y="156" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#E6F0E9">۳. روابط توپولوژیک فضا (پیاژه و هیلیر)</text>
+        <text x="477" y="180" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#E6F0E9">۴. پناهگاه به‌مثابه کنش و رابطه (ونگر و اپلتون)</text>
+
+        <!-- Right Box: Target Thesis -->
+        <rect x="30" y="30" width="275" height="205" rx="16" fill="#DCE6DE" stroke="#4A6D58" stroke-width="1.8"/>
+        <text x="167" y="62" text-anchor="middle" font-family="Vazirmatn" font-weight="800" font-size="14" fill="#2F4B3B">موضوع پژوهش حاضر</text>
+        <line x1="55" y1="75" x2="280" y2="75" stroke="#9BB5A4"/>
+        <text x="167" y="102" text-anchor="middle" font-family="Vazirmatn" font-size="12.5" fill="#2A2521">• پناهگاه = کیفیت رابطه‌ای و تجربه زیسته</text>
+        <text x="167" y="130" text-anchor="middle" font-family="Vazirmatn" font-size="12.5" fill="#2A2521">• عاملیت بدنمند کودک در بازسازمان‌دهی مرزها</text>
+        <text x="167" y="158" text-anchor="middle" font-family="Vazirmatn" font-size="12.5" fill="#2A2521">• تحلیل توپولوژیک درون، بیرون و آستانه</text>
+        <text x="167" y="186" text-anchor="middle" font-family="Vazirmatn" font-size="12.5" fill="#2A2521">• بازاندیشی معماری آموزشی کودکان ۷ تا ۱۲ سال</text>
+
+        <!-- Arrows -->
+        <line x1="650" y1="132" x2="608" y2="132" stroke="#4A6D58" stroke-width="2.5" marker-end="url(#arr1)"/>
+        <line x1="355" y1="132" x2="313" y2="132" stroke="#4A6D58" stroke-width="2.5" marker-end="url(#arr1)"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- SECTION 2: FOUNDATIONAL ARTICLES -->
+  <section id="sec-foundations" class="research-section">
+    <div class="section-header">
+      <div>
+        <span class="sec-num">بخش دوم</span>
+        <h2>مقالات و متون پایه: الگوها، نظریه‌ها و مفاهیم بنیادین عاملیت فضا</h2>
+      </div>
+      <span class="section-sub">تحلیل هسته نظری برگرفته از چارچوب ارزیابی مبتنی بر افوردانس، پدیدارشناسی بدنمند و توپولوژی</span>
+    </div>
+
+    <div class="text-with-portrait">
+      <div class="text-col">
+        <p>
+          بنیان نظری این پژوهش بر پیوند میان روان‌شناسی بوم‌شناختی <span class="cite">(Gibson, 1979)</span>، چارچوب ارزیابی معماری مبتنی بر افوردانس <span class="cite">(Mohammadi & Koutamanis, 2025)</span>، پدیدارشناسی بدن زیسته <span class="cite">(Merleau-Ponty, 2012)</span> و مطالعات تجربی و شبه‌تجربی بازی و قطعات آزاد <span class="cite">(Pereira et al., 2023; Eichengreen et al., 2023)</span> استوار است. در این چارچوب، از دوتاریخی‌های کلاسیک (عینی–ذهنی، صورت–کارکرد، فرد–محیط) عبور می‌شود؛ افوردانس و عاملیت نه ویژگی ایستا در کالبد بنا و نه صرفاً در ذهن کودک، بلکه محصول <strong>هم‌ساخته‌شدگی مستمر (Co-constitution)</strong> و <strong>جفت‌شدگی ادراک–کنش</strong> در موقعیت فضایی هستند <span class="cite">(Withagen et al., 2012; Segundo-Ortin, 2020)</span>.
+        </p>
+        <p>
+          افزون بر این، تمایز میان <strong>ساخت نیچ (Niche Construction)</strong> و <strong>اتخاذ نیچ (Niche Adoption)</strong> <span class="cite">(Odling-Smee et al., 2003)</span> نشان می‌دهد که کودک هم رفتار خود را با فرصت‌های محیط وفق می‌دهد و هم با جابه‌جایی اشیا، ایجاد مرز و تغییر محدوده درون و بیرون، محیط را فعالانه دگرگون می‌سازد. از سوی دیگر، مرور مطالعات تجربی و شبه‌تجربی نشان می‌دهد که افزودن عناصر انعطاف‌پذیر (Loose Parts) و طراحی مداخلات محیطی می‌تواند میزان مشارکت، خلاقیت و تنظیم رفتار فضایی کودکان را دگرگون کند <span class="cite">(Pereira et al., 2023; Eichengreen et al., 2023)</span>.
+        </p>
+      </div>
+      <figure id="fig-6" class="figure-block portrait">
+        <img src="assets/images/img-stone-alcove.jpg" alt="کودک در طاقچه قوسی سنگی و لمس دیواره فضا" loading="lazy" onerror="handleImgError(this, 'img-stone-alcove.jpg')">
+        <figcaption>
+          <strong>شکل ۶. ادراک بدنمند و «می‌توانم» حرکتی —</strong>
+          کودک فضا را با لمس می‌شناسد و جهت نگاه او میدان امکان‌های فضا را می‌گشاید.
+          <span class="ai-conceptual-note">تصویر مفهومی (تولیدشده با هوش مصنوعی)، نه داده میدانی</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <figure id="fig-7" class="figure-block landscape">
+      <img src="assets/images/img-movable-partitions.jpg" alt="کودک در حال جابه‌جایی پارتیشن‌های چوبی برای تعریف مرز" loading="lazy" onerror="handleImgError(this, 'img-movable-partitions.jpg')">
+      <figcaption>
+        <strong>شکل ۷. بازسازمان‌دهی مرز —</strong>
+        کودک با جابه‌جایی پارتیشن، محدوده درون و بیرون را خودش تعریف می‌کند (Pereira et al., 2023; Eichengreen et al., 2023).
+        <span class="ai-conceptual-note">تصویر مفهومی (تولیدشده با هوش مصنوعی)، نه داده میدانی</span>
+      </figcaption>
+    </figure>
+
+    <div id="diag-b" class="research-diagram-card">
+      <div class="diagram-title">
+        <span>دیاگرام ب: پناهگاه، بدنمندی و توپولوژی</span>
+        <span class="badge-type en">Diagram B • Conceptual Tree</span>
+      </div>
+      <div class="diagram-img-wrap" onclick="openLightbox('assets/images/diag-B-tree.png', 'دیاگرام ب: پناهگاه، بدنمندی و توپولوژی')">
+        <img src="assets/images/diag-B-tree.png" alt="دیاگرام درختی پناهگاه، بدنمندی و توپولوژی؛ تجربه فضایی و سازمان‌یابی جهان کودک" loading="lazy" onerror="handleImgError(this, 'diag-B-tree.png')">
+        <span class="zoom-hint">🔍 برای بزرگ‌نمایی کلیک کنید</span>
+      </div>
+      <p class="diagram-desc">
+        این دیاگرام درختی پیوند ساختاری میان ریشه‌های فلسفی پدیدارشناسی مرلوپونتی و محیط معماری کودک را با تنه عاملیت بدنمند و شاخه‌های روابط توپولوژیک (درون و بیرون، مرز، مجاورت و پیوستگی) نشان می‌دهد. در تاج درخت، تجربه پناهگاه و بازسازمان‌دهی فضا به‌عنوان برآیند امکان‌های حفاظت، میدان دید و عقب‌نشینی بازنمایی شده است.
+      </p>
+    </div>
+
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>الگو / نظریه پایه</th>
+            <th>منبع مرجع (رفرنس)</th>
+            <th>گزاره کلیدی نظری</th>
+            <th>کاربست تحلیلی در عاملیت فضا و پناهگاه</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>نظریه افوردانس و عبور از دوتاریخی عینی–ذهنی</strong></td>
+            <td class="ltr">Gibson (1977, 1979/1986); Mohammadi & Koutamanis (2025)</td>
+            <td>افوردانس هم واقعیتی محیطی است و هم رفتاری؛ امکان کنش نسبت به توانایی‌های بدنی موجود زنده.</td>
+            <td>پناهگاه نه در سنگ و آجر نهفته است و نه در خیال صرف؛ در نسبت میان مقیاس بدن کودک و کالبد فضا شکل می‌گیرد.</td>
+          </tr>
+          <tr>
+            <td><strong>پدیدارشناسی بدن زیسته و قصدآمیزی حرکتی</strong></td>
+            <td class="ltr">Merleau-Ponty (2012); Jackson (2018); Mooney (2022)</td>
+            <td>بدن سوژه ادراک است و فضا نه محفظه هندسی، بلکه میدان امکان‌های «می‌توانم» حرکتی است.</td>
+            <td>تشخیص و تصرف پناهگاه از رهگذر خم‌شدن، خزیدن، مکث‌کردن و هم‌گام‌شدن پیشاتأملی بدن با گوشه‌ها و آستانه‌ها رخ می‌دهد.</td>
+          </tr>
+          <tr>
+            <td><strong>شخصیت فراخوانانه افوردانس‌ها</strong></td>
+            <td class="ltr">Withagen et al. (2012); Segundo-Ortin (2020)</td>
+            <td>افوردانس‌ها تنها ممکن‌ساز نیستند، بلکه رفتارهای معینی را فعالانه فرامی‌خوانند و برمی‌انگیزند.</td>
+            <td>آستانه‌ها، فرورفتگی‌ها و ترازهای متفاوت در مدرسه، کنش عقب‌نشینی یا مشاهده را در کودک فرامی‌خوانند.</td>
+          </tr>
+          <tr>
+            <td><strong>هم‌ساخته‌شدگی، ساخت نیچ و اتخاذ نیچ</strong></td>
+            <td class="ltr">Odling-Smee et al. (2003); Smith & Varzi (1999)</td>
+            <td>موجودات هم محیط را تغییر می‌دهند تا افوردانس تازه بسازند (ساخت نیچ) و هم خود را وفق می‌دهند (اتخاذ نیچ).</td>
+            <td>کودک هم از طاقچه موجود استفاده می‌کند و هم با پتو، صندلی یا قطعات آزاد مرز پناهگاه شخصی خود را می‌سازد.</td>
+          </tr>
+          <tr>
+            <td><strong>تمایز حس عاملیت از حس مالکیت بدنی</strong></td>
+            <td class="ltr">Gallagher (2000, 2005); Kalckert & Ehrsson (2012)</td>
+            <td>حس عاملیت به آغازگری و کنترل کنش برمی‌گردد و با طرح‌واره بدنی ناخودآگاه گره خورده است.</td>
+            <td>تفکیک دقیق کنش بدنمند کودک در تنظیم ورود و خروج از مالکیت حقوقی یا اجتماعی فضا.</td>
+          </tr>
+          <tr>
+            <td><strong>قابلیت‌های بالفعل‌شده و تحرک مستقل</strong></td>
+            <td class="ltr">Heft (1989); Kyttä (2002, 2004)</td>
+            <td>تمایز میان قابلیت‌های بالقوه محیط و قابلیت‌هایی که کودک در عمل کشف و محقق می‌کند.</td>
+            <td>وجود یک گوشه دنج در نقشه مدرسه به معنای تحقق پناهگاه نیست تا زمانی که کودک آن را انتخاب و بالفعل کند.</td>
+          </tr>
+          <tr>
+            <td><strong>پیکربندی فضایی و روابط توپولوژیک</strong></td>
+            <td class="ltr">Piaget & Inhelder (1956); Hillier (1996)</td>
+            <td>مجاورت، مرز، درون/بیرون، محصورشدگی و پیوستگی نخستین سازه‌های فضایی کودک و پایه گراف‌های اتصال‌اند.</td>
+            <td>تحلیل آستانه، عمق دسترسی و میزان دیدپذیری پناهگاه در پیوند با کل سازمان فضایی مدرسه.</td>
+          </tr>
+          <tr>
+            <td><strong>مطالعات تجربی قطعات آزاد و مداخله محیطی</strong></td>
+            <td class="ltr">Pereira et al. (2023); Eichengreen et al. (2023)</td>
+            <td>توزیع قطعات آزاد (Loose Parts) در حیاط مدرسه الگوهای بازی، مشارکت و تعامل بدنی را تغییر می‌دهد.</td>
+            <td>پشتوانه روش‌شناختی برای ثبت تغییر رفتار فضایی کودکان هنگام در اختیار داشتن عناصر قابل بازسازمان‌دهی.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="diagram-wrapper">
+      <div class="diagram-title">
+        <span>دیاگرام ۲-۱: سازوکار پیوند نظریات پایه در تولید عاملیت فضایی و پناهگاه</span>
+        <span class="badge-type en">Theoretical Synthesis Matrix</span>
+      </div>
+      <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#7E644C"/>
+          </marker>
+        </defs>
+        <!-- Top row: 4 pillars -->
+        <rect x="725" y="20" width="210" height="75" rx="12" fill="#DCE6DE" stroke="#4A6D58" stroke-width="1.5"/>
+        <text x="830" y="48" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="13" fill="#2F4B3B">پدیدارشناسی مرلوپونتی</text>
+        <text x="830" y="72" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">بدن زیسته + طرح‌واره بدنی + «می‌توانم»</text>
+
+        <rect x="495" y="20" width="210" height="75" rx="12" fill="#EFE6DA" stroke="#B5997E" stroke-width="1.5"/>
+        <text x="600" y="48" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="13" fill="#7E644C">بوم‌شناسی گیبسون و کیتا</text>
+        <text x="600" y="72" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">افوردانس فراخوان + قابلیت بالفعل‌شده</text>
+
+        <rect x="265" y="20" width="210" height="75" rx="12" fill="#DCE6DE" stroke="#4A6D58" stroke-width="1.5"/>
+        <text x="370" y="48" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="13" fill="#2F4B3B">توپولوژی پیاژه و هیلیر</text>
+        <text x="370" y="72" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">مرز، آستانه، درون/بیرون، عمق دسترسی</text>
+
+        <rect x="25" y="20" width="220" height="75" rx="12" fill="#EFE6DA" stroke="#B5997E" stroke-width="1.5"/>
+        <text x="135" y="48" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="13" fill="#7E644C">نظریه پناهگاه و ساخت نیچ</text>
+        <text x="135" y="72" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">دیدن بی‌دیده شدن + تغییر فعال مرزها</text>
+
+        <!-- Converging arrows -->
+        <line x1="830" y1="95" x2="560" y2="145" stroke="#7E644C" stroke-width="1.8" marker-end="url(#arr2)"/>
+        <line x1="600" y1="95" x2="510" y2="145" stroke="#7E644C" stroke-width="1.8" marker-end="url(#arr2)"/>
+        <line x1="370" y1="95" x2="450" y2="145" stroke="#7E644C" stroke-width="1.8" marker-end="url(#arr2)"/>
+        <line x1="135" y1="95" x2="400" y2="145" stroke="#7E644C" stroke-width="1.8" marker-end="url(#arr2)"/>
+
+        <!-- Core Engine -->
+        <rect x="240" y="150" width="480" height="52" rx="26" fill="#4A6D58"/>
+        <text x="480" y="181" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="13.5" fill="#FFFFFF">هم‌ساخته‌شدگی مستمر کودک و فضا (جفت‌شدگی ادراک–کنش + بازخورد رفتاری)</text>
+
+        <line x1="480" y1="202" x2="480" y2="225" stroke="#4A6D58" stroke-width="2" marker-end="url(#arr2)"/>
+
+        <!-- Outcome -->
+        <rect x="290" y="228" width="380" height="38" rx="10" fill="#B5997E"/>
+        <text x="480" y="252" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="13" fill="#FFFFFF">پدیدآوردن و تشخیص پناهگاه (امنیت، خلوت، کنترل و تعلق)</text>
+      </svg>
+    </div>
+
+    <div id="diag-f" class="research-diagram-card">
+      <div class="diagram-title">
+        <span>دیاگرام و: سه خوشه نظری و پیوند آن‌ها در «پناهگاه به‌مثابه تجربه رابطه‌ای و زیسته»</span>
+        <span class="badge-type en">Diagram F • Theoretical Clusters</span>
+      </div>
+      <div class="diagram-img-wrap" onclick="openLightbox('assets/images/diag-F-theory-clusters.jpg', 'دیاگرام و: سه خوشه نظری و پیوند آن‌ها در «پناهگاه به‌مثابه تجربه رابطه‌ای و زیسته»')">
+        <img src="assets/images/diag-F-theory-clusters.jpg" alt="سه خوشه نظری: بدن زیسته و کارگزاری تجسم‌یافته، روابط توپولوژیک پیاژه و اینهلدر، و چشم‌انداز–پناه و زیست‌دوستی که به پناهگاه به‌مثابه تجربه رابطه‌ای در فضا می‌رسند" loading="lazy" onerror="handleImgError(this, 'diag-F-theory-clusters.jpg')">
+        <span class="zoom-hint">🔍 برای بزرگ‌نمایی کلیک کنید</span>
+      </div>
+      <p class="diagram-desc">
+        این دیاگرام سه خوشه نظری پژوهش را کنار هم می‌گذارد: بدن زیسته و کارگزاری تجسم‌یافته در مدرسه، روابط فضایی توپولوژیک در نگاه پیاژه و اینهلدر، و نظریه چشم‌انداز–پناه همراه با رویکرد زیست‌دوستی. هر سه خوشه در «پناهگاه به‌مثابه تجربه رابطه‌ای و زیسته در فضا» به هم می‌رسند.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 3: PROBLEM STATEMENT -->
+  <section id="sec-problem" class="research-section">
+    <div class="section-header">
+      <div>
+        <span class="sec-num">بخش سوم</span>
+        <h2>بیان مسئله: از وضع موجود تا صورت‌بندی شکاف پژوهشی</h2>
+      </div>
+      <span class="section-sub">تحلیل ساختارمند وضع موجود، وضع مطلوب، متغیربندی و مسئله محوری</span>
+    </div>
+
+    <h3>۱-۳. وضع موجود: کودک، تجربه فضایی و محیط آموزشی</h3>
+    <p>
+      پژوهش‌های معاصر حوزه محیط کودک به‌تدریج از توصیف صرف ویژگی‌های کالبدی به این پرسش حرکت کرده‌اند که کودکان چگونه فضا را می‌خوانند، برمی‌گزینند و در کنش‌های روزمره به آن معنا می‌بخشند <span class="cite">(Martin et al., 2023; Iurchyshyn, 2025)</span>. در فضاهای آموزشی، مطالعات نشان می‌دهند که کودکان ۸ تا ۱۰ ساله «فضاهای میانی»، لبه‌ها و گوشه‌های کم‌نظارت را برای بازی خودهدایت‌شده و عقب‌نشینی انتخاب می‌کنند، هرچند این نقاط غالباً در مقررات مدرسه نادیده گرفته یا ممنوع می‌شوند <span class="cite">(Aminpour et al., 2020; Wenger et al., 2023)</span>. در فضاهای داخلی نیز کودکان مکان‌های خصوصی دارای راه خروج و امکان انتخاب شخصی را ترجیح می‌دهند <span class="cite">(Sevinçli & Şahin, 2024; Zhang et al., 2024)</span> و پنهان‌گاه‌سازی را کنشی معنادار برای کسب خودمختاری و کنترل تجربه می‌کنند <span class="cite">(Wenger et al., 2024; Colwell et al., 2016)</span>.
+    </p>
+    <p>
+      بااین‌حال، ادبیات موجود دچار سه محدودیت بنیادین است: نخست، بخش عمده شواهد پناهگاه کودک به سنین پیش‌دبستانی یا محیط خانه محدود مانده و دانش‌آموزان ۷ تا ۱۲ ساله در فضاهای آموزشی دبستان کمتر بررسی شده‌اند <span class="cite">(Mårtensson et al., 2025; Wenger et al., 2024)</span>. دوم، پشتوانه تجربی نظریه چشم‌انداز–پناهگاه <span class="cite">(Appleton, 1975)</span> ناهمسان است؛ فراتحلیل ۳۴ مطالعه نشان داده که از ۲۷ آزمون مربوط به پناه، تنها ۸ مورد تأییدکننده بوده و عمده نمونه‌ها بزرگسال بوده‌اند <span class="cite">(Dosen & Ostwald, 2016)</span>. سوم، شاخص‌های کمّی پیکربندی فضا مانند یکپارچگی و ایزوویست به‌تنهایی الگوی استفاده واقعی کودک را توضیح نمی‌دهند <span class="cite">(Peker & Büyükşahin, 2026; Hillier, 1996)</span>.
+    </p>
+
+    <div id="diag-a" class="research-diagram-card">
+      <div class="diagram-title">
+        <span>دیاگرام الف: نمودار قیفی تبیین مسئله و هدف پژوهش</span>
+        <span class="badge-type en">Diagram A • Problem Funnel</span>
+      </div>
+      <div class="diagram-img-wrap" onclick="openLightbox('assets/images/diag-A-funnel.png', 'دیاگرام الف: نمودار قیفی تبیین مسئله و هدف پژوهش')">
+        <img src="assets/images/diag-A-funnel.png" alt="نمودار قیفی تبیین مسئله و هدف پژوهش از حوزه گسترده تا هدف نهایی" loading="lazy" onerror="handleImgError(this, 'diag-A-funnel.png')">
+        <span class="zoom-hint">🔍 برای بزرگ‌نمایی کلیک کنید</span>
+      </div>
+      <p class="diagram-desc">
+        این نمودار قیفی سیر تحلیلی پژوهش را از سطح کلان مطالعات محیط کودک، شناخت فضایی و پناهگاه به سمت فضاهای آموزشی و حوزه‌های خلوت باریک‌تر می‌کند. در گام‌های پایینی، نسبت ادراک بدنمند، عاملیت فضایی و روابط توپولوژیک در پناهگاه متمرکز شده و به پرسش و هدف تبیین پدیدارشناختی تجربه پناهگاه منتهی می‌شود.
+      </p>
+    </div>
+
+    <h3>۲-۳. وضع مطلوب: پناهگاه به‌مثابه رابطه زیسته و عاملیت بدنمند</h3>
+    <div class="text-with-portrait">
+      <div class="text-col">
+        <p>
+          در وضع مطلوب، کیفیت پناه نه یک ویژگی از پیش موجود در کالبد فضا، بلکه کیفی برآمده از رابطه پویا میان کودک و محیط تعریف می‌شود که از مسیر ادراک بدنمند و عاملیت فضایی شکل می‌گیرد. بر پایه پدیدارشناسی <span class="cite">Merleau-Ponty (2012)</span>، بدن نه ابزاری بیرونی، بلکه سوژه ادراک و واسطه بنیادین تجربه فضا است و پیوندی پیش‌انعکاسی با محیط برقرار می‌کند <span class="cite">(Seamon, 2024; Jelić et al., 2016)</span>. در این چارچوب، عاملیت بدنمند به توان کودک در آغاز، انتخاب، هدایت و تنظیم کنش خود در نسبت با امکان‌های فضا اشاره دارد <span class="cite">(Segundo-Ortin, 2020; Popova & Rączaszek-Leonardi, 2020)</span> و باید از حس مالکیت بدنی متمایز نگه داشته شود <span class="cite">(Gallagher, 2000; Kalckert & Ehrsson, 2012)</span>.
+        </p>
+      </div>
+      <figure id="fig-8" class="figure-block portrait">
+        <img src="assets/images/img-wicker-pod-stream.jpg" alt="کودک نشسته در نیم‌کره حصیری کنار جویبار با دید به مسیر" loading="lazy" onerror="handleImgError(this, 'img-wicker-pod-stream.jpg')">
+        <figcaption>
+          <strong>شکل ۸. تعادل دیدن بدون دیده‌شدن —</strong>
+          کودک در محصوریت نرم نشسته و به مسیر و آب مشرف است؛ پیوستگی توپولوژیک درون/بیرون و عمق دسترسی.
+          <span class="ai-conceptual-note">تصویر مفهومی (تولیدشده با هوش مصنوعی)، نه داده میدانی</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <h3>۳-۳. صورت‌بندی مسئله و منطق متغیرها</h3>
+    <p>
+      با توجه به اینکه یک موقعیت کالبدی واحد ممکن است برای یک کودک احساس پناه و خلوت فراهم کند و برای کودک دیگر ناخوشایند یا محدودکننده باشد <span class="cite">(Gibson, 1979; Kyttä, 2004)</span>، مسئله اصلی پژوهش صرفاً شناسایی گوشه‌های مخفی نیست؛ بلکه تبیین چگونگی شکل‌گیری تجربه پناهگاه در تعامل میان <strong>روابط توپولوژیک محیط</strong> (درون و بیرون، مرز، آستانه، محصورشدگی، مجاورت و پیوستگی به‌مثابه عدسی تحلیلی و نه ادعای تقدم مطلق شناختی بر هندسه اقلیدسی؛ <span class="cite">Piaget & Inhelder, 1956; Lee & Spelke, 2008; Yousif et al., 2025</span>)، <strong>ادراک بدنمند</strong> و <strong>عاملیت فضایی کودک</strong> (از طریق شاخص‌های رفتاری ایجاد مرز، تغییر محدوده درون و بیرون و تنظیم امکان ورود و خروج) است.
+    </p>
+
+    <div class="diagram-wrapper">
+      <div class="diagram-title">
+        <span>دیاگرام ۳-۱: ساختار قیف بیان مسئله، متغیربندی و پل میان وضع موجود و وضع مطلوب</span>
+        <span class="badge-type en">Problem Statement & Variables Model</span>
+      </div>
+      <svg viewBox="0 0 960 310" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#4A6D58"/>
+          </marker>
+        </defs>
+        <!-- Top: Current vs Desired -->
+        <rect x="515" y="18" width="420" height="82" rx="14" fill="#EFE6DA" stroke="#B5997E" stroke-width="1.5"/>
+        <text x="725" y="44" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="13.5" fill="#7E644C">وضع موجود (شکاف دانش)</text>
+        <text x="725" y="67" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">تمرکز بر کالبد ایستا، نمونه بزرگسال یا پیش‌دبستانی، ناهمسانی شواهد پناهگاه</text>
+        <text x="725" y="86" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">(Dosen & Ostwald, 2016; Aminpour et al., 2020; Peker & Büyükşahin, 2026)</text>
+
+        <rect x="25" y="18" width="420" height="82" rx="14" fill="#DCE6DE" stroke="#4A6D58" stroke-width="1.5"/>
+        <text x="235" y="44" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="13.5" fill="#2F4B3B">وضع مطلوب (افق نظری)</text>
+        <text x="235" y="67" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">پناهگاه به‌مثابه رابطه زیسته در پیوند بدن، عاملیت کودک و سازمان فضایی</text>
+        <text x="235" y="86" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">(Merleau-Ponty, 2012; Segundo-Ortin, 2020; Wenger et al., 2024)</text>
+
+        <!-- Variable Chain -->
+        <rect x="705" y="138" width="230" height="92" rx="14" fill="#FFFDF9" stroke="#7E644C" stroke-width="1.8"/>
+        <text x="820" y="162" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="13" fill="#7E644C">ویژگی سازمان فضایی (مستقل)</text>
+        <text x="820" y="184" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">روابط توپولوژیک محیط:</text>
+        <text x="820" y="203" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">درون/بیرون، مرز، آستانه، محصورگی،</text>
+        <text x="820" y="220" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">مجاورت، پیوستگی و عمق دسترسی</text>
+
+        <rect x="365" y="130" width="280" height="108" rx="14" fill="#4A6D58"/>
+        <text x="505" y="154" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="13" fill="#FFFFFF">متغیرهای میانجی و حلقه رفتاری</text>
+        <text x="505" y="176" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#E6F0E9">۱. ادراک بدنمند (لمس، جاگیری، حرکت)</text>
+        <text x="505" y="196" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#E6F0E9">۲. عاملیت فضایی کودک (انتخاب و تصرف)</text>
+        <text x="505" y="218" text-anchor="middle" font-family="Vazirmatn" font-weight="600" font-size="11.5" fill="#F6E6D2">بازسازمان‌دهی توپولوژیک: ایجاد مرز، تغییر محدوده، تنظیم ورود/خروج</text>
+
+        <rect x="25" y="138" width="280" height="92" rx="14" fill="#FFFDF9" stroke="#4A6D58" stroke-width="1.8"/>
+        <text x="165" y="162" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="13" fill="#2F4B3B">تجربه پناهگاه (وابسته)</text>
+        <text x="165" y="185" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">کیفیت برآمده از رابطه کودک و فضا:</text>
+        <text x="165" y="206" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">احساس امنیت، خلوت انتخابی،</text>
+        <text x="165" y="223" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">کنترل بر تعامل و تعلق به مکان</text>
+
+        <line x1="705" y1="184" x2="653" y2="184" stroke="#4A6D58" stroke-width="2.2" marker-end="url(#arr3)"/>
+        <line x1="365" y1="184" x2="313" y2="184" stroke="#4A6D58" stroke-width="2.2" marker-end="url(#arr3)"/>
+
+        <!-- Bottom Context Bar -->
+        <rect x="140" y="258" width="680" height="36" rx="18" fill="#EDE4D8" stroke="#B5997E"/>
+        <text x="480" y="281" text-anchor="middle" font-family="Vazirmatn" font-weight="600" font-size="12.5" fill="#62584F">بستر مطالعه: فضاهای آموزشی کودکان ۷ تا ۱۲ ساله (طاقچه‌های کلاس، راهرو و پله، آستانه داخل–بیرون و لبه‌های حیاط)</text>
+      </svg>
+    </div>
+
+    <div id="diag-c" class="research-diagram-card">
+      <div class="diagram-title">
+        <span>دیاگرام ج: نمودار علت و معلولی تجربه پناهگاه کودک</span>
+        <span class="badge-type en">Diagram C • Causal Fishbone</span>
+      </div>
+      <div class="diagram-img-wrap" onclick="openLightbox('assets/images/diag-C-causal.png', 'دیاگرام ج: نمودار علت و معلولی تجربه پناهگاه کودک')">
+        <img src="assets/images/diag-C-causal.png" alt="نمودار علت و معلولی تجربه پناهگاه کودک با چهار محور اصلی" loading="lazy" onerror="handleImgError(this, 'diag-C-causal.png')">
+        <span class="zoom-hint">🔍 برای بزرگ‌نمایی کلیک کنید</span>
+      </div>
+      <p class="diagram-desc">
+        این نمودار استخوان‌ماهی چهار خوشه علّی شکل‌دهنده تجربه پناهگاه کودک (موقعیتی و رابطه‌ای) را به تصویر می‌کشد: قابلیت‌های محیطی و تحرک (گیبسون و کیتا)، بدن زیسته و پدیدارشناسی (مرلوپونتی)، سازمان توپولوژیک و پیکربندی (مرز، آستانه و پیوستگی) و روایت و عاملیت کودک (انتخاب، مکث و بازسازمان‌دهی).
+      </p>
+    </div>
+
+    <div id="diag-g" class="research-diagram-card">
+      <div class="diagram-title">
+        <span>دیاگرام ز: ماتریس روش‌شناسی و شکاف پژوهشی</span>
+        <span class="badge-type en">Diagram G • Methodology & Gap Matrix</span>
+      </div>
+      <div class="diagram-img-wrap" onclick="openLightbox('assets/images/diag-G-method-gap-matrix.jpg', 'دیاگرام ز: ماتریس روش‌شناسی و شکاف پژوهشی')">
+        <img src="assets/images/diag-G-method-gap-matrix.jpg" alt="ماتریس سه‌ستونه پژوهش‌های سنتی، گذار و جهت‌گیری نوین و شکاف پژوهشی برای کودکان ۷ تا ۱۲ ساله" loading="lazy" onerror="handleImgError(this, 'diag-G-method-gap-matrix.jpg')">
+        <span class="zoom-hint">🔍 برای بزرگ‌نمایی کلیک کنید</span>
+      </div>
+      <p class="diagram-desc">
+        این ماتریس در پنج ردیف (رویکرد نظری، مفاهیم کلیدی، روش‌شناسی، شواهد پژوهشی و شکاف پژوهشی) نشان می‌دهد که فرضیات پژوهش‌های سنتی چگونه به جهت‌گیری نوین این پژوهش (کنشگری تجسم‌یافته، سازماندهی مجدد توپولوژیک، مشاهده پدیدارشناختی، روش‌های چندگانه و ثبت تجربه زیسته کودک) و در نهایت به شکاف‌ها و کاربردهای پژوهش می‌رسد.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 4: SIGNIFICANCE & NECESSITY -->
+  <section id="sec-significance" class="research-section">
+    <div class="section-header">
+      <div>
+        <span class="sec-num">بخش چهارم</span>
+        <h2>اهمیت و ضرورت پژوهش (نظری، روش‌شناختی و کاربردی)</h2>
+      </div>
+      <span class="section-sub">توجیه علمی و معمارانه بازخوانی تجربه زیسته کودک در محیط‌های آموزشی</span>
+    </div>
+
+    <div class="grid-2">
+      <div class="info-box">
+        <h4>۱-۴. اهمیت نظری و معرفت‌شناختی</h4>
+        <p>
+          اهمیت این پژوهش در آن است که تجربه زیسته کودک را به‌عنوان بخشی اصیل از شناخت کیفیت فضای آموزشی به رسمیت می‌شناسد؛ محیط آموزشی نه مجموعه‌ای از عملکردهای ازپیش‌تعریف‌شده، بلکه بستری پویا برای حرکت، ادراک، مکث و انتخاب است <span class="cite">(Merleau-Ponty, 2012; Jelić et al., 2016)</span>. تمرکز بر عاملیت بدنمند، تحلیل معماری کودک را از توجه صرف به مشارکت رسمی فراتر می‌برد و کنش‌های خرد بدنی مانند نزدیک‌شدن، جهت‌گیری و تنظیم مرز را وارد نظریه معماری می‌کند <span class="cite">(Segundo-Ortin, 2020; Popova & Rączaszek-Leonardi, 2020)</span>.
+        </p>
+      </div>
+      <div class="info-box nescafe-accent">
+        <h4>۲-۴. ضرورت شناختی و کالبدی</h4>
+        <p>
+          برداشت طراحان بزرگسال از «فضای مناسب کودک» به‌تنهایی نمی‌تواند معنای تجربه‌شده محیط را آشکار کند <span class="cite">(Martin et al., 2023; Iurchyshyn, 2025)</span>. وجود یک گوشه محصور الزاماً به احساس امنیت منجر نمی‌شود و چه بسا برای برخی کودکان محدودکننده یا ناخوشایند باشد؛ ازاین‌رو بررسی هم‌زمان ویژگی‌های فضایی و کنش کودک ضروری است <span class="cite">(Gibson, 1979; Kyttä, 2004; Wenger et al., 2024)</span>.
+        </p>
+      </div>
+      <div class="info-box nescafe-accent">
+        <h4>۳-۴. ضرورت روش‌شناختی</h4>
+        <p>
+          تحلیل نقشه، ابعاد و پیکربندی فضا باید با مشاهده مستقیم رفتار و دریافت دیدگاه کودکان همراه شود. روش‌های کودک‌محور مانند پیاده‌روی گفت‌وگومحور و تور هدایت‌شده توسط کودک، با رعایت رضایت والدین، موافقت آگاهانه کودک و اصول اخلاقی، پیوند میان ساختار فضا و تجربه زیسته را روشن می‌سازند <span class="cite">(McFadden et al., 2023; Hammarsten, 2025)</span>.
+        </p>
+      </div>
+      <div class="info-box">
+        <h4>۴-۴. ضرورت کاربردی برای طراحی مدرسه</h4>
+        <p>
+          خروجی مطلوب این پژوهش ارائه یک چک‌لیست ثابت برای ساخت «گوشه آرام» نیست، بلکه تبیین رابطه میان مرزها، آستانه‌ها، دیدپذیری و امکان انتخاب کودکان است تا طراحان فضاهای آموزشی بتوانند محیط‌هایی انعطاف‌پذیر و پاسخ‌گو به عاملیت کودک بیافرینند <span class="cite">(Hillier, 1996; Kyttä, 2004)</span>.
+        </p>
+      </div>
+    </div>
+
+    <figure id="fig-9" class="figure-block landscape">
+      <img src="assets/images/img-group-booths.jpg" alt="کودکان در غرفه‌های چوبی گروهی از پیش طراحی‌شده توسط بزرگسال" loading="lazy" onerror="handleImgError(this, 'img-group-booths.jpg')">
+      <figcaption>
+        <strong>شکل ۹. پناهگاه از پیش طراحی‌شده توسط بزرگسال —</strong>
+        نمونه‌ای از کالبد ایستا که برای مقایسه با تصاویر عاملیت‌محور (شکل‌های ۵ و ۷) آمده است.
+        <span class="ai-conceptual-note">تصویر مفهومی (تولیدشده با هوش مصنوعی)، نه داده میدانی</span>
+      </figcaption>
+    </figure>
+
+    <div class="comparison-wrapper">
+      <div class="comparison-title">
+        <span>کالبد ایستا در برابر عاملیت بدنمند</span>
+        <span class="badge-type en">Comparative Conceptual Strip</span>
+      </div>
+      <div class="comparison-grid">
+        <figure class="figure-block">
+          <img src="assets/images/img-hideout-natural.jpg" alt="شکل ۵: پناهگاه ساخته‌شده با دست کودک" loading="lazy" onerror="handleImgError(this, 'img-hideout-natural.jpg')">
+          <figcaption>
+            <strong>شکل ۵. پناهگاه ساخته‌شده با دست کودک —</strong>
+            ساخت نیچ و خلق پناهگاه با شاخه، پارچه و سنگ.
+            <span class="ai-conceptual-note">تصویر مفهومی (تولیدشده با هوش مصنوعی)، نه داده میدانی</span>
+          </figcaption>
+        </figure>
+        <figure class="figure-block">
+          <img src="assets/images/img-movable-partitions.jpg" alt="شکل ۷: بازسازمان‌دهی مرز با پارتیشن" loading="lazy" onerror="handleImgError(this, 'img-movable-partitions.jpg')">
+          <figcaption>
+            <strong>شکل ۷. بازسازمان‌دهی مرز —</strong>
+            تعریف پویای درون و بیرون با جابه‌جایی پارتیشن‌های چوبی.
+            <span class="ai-conceptual-note">تصویر مفهومی (تولیدشده با هوش مصنوعی)، نه داده میدانی</span>
+          </figcaption>
+        </figure>
+        <figure class="figure-block">
+          <img src="assets/images/img-group-booths.jpg" alt="شکل ۹: پناهگاه از پیش طراحی‌شده توسط بزرگسال" loading="lazy" onerror="handleImgError(this, 'img-group-booths.jpg')">
+          <figcaption>
+            <strong>شکل ۹. پناهگاه از پیش طراحی‌شده توسط بزرگسال —</strong>
+            کالبد ثابت و ازپیش‌تعیین‌شده در برابر عاملیت انتخاب‌گر کودک.
+            <span class="ai-conceptual-note">تصویر مفهومی (تولیدشده با هوش مصنوعی)، نه داده میدانی</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="diagram-wrapper">
+      <div class="diagram-title">
+        <span>دیاگرام ۴-۱: ماتریس چهارگانه اهمیت و ضرورت پژوهش و پیامدهای آن</span>
+        <span class="badge-type en">Significance & Necessity Architecture</span>
+      </div>
+      <svg viewBox="0 0 960 240" xmlns="http://www.w3.org/2000/svg">
+        <rect x="730" y="25" width="205" height="185" rx="14" fill="#DCE6DE" stroke="#4A6D58" stroke-width="1.5"/>
+        <text x="832" y="55" text-anchor="middle" font-family="Vazirmatn" font-weight="800" font-size="13.5" fill="#2F4B3B">بُعد نظری</text>
+        <text x="832" y="85" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">پیوند پدیدارشناسی مرلوپونتی،</text>
+        <text x="832" y="105" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">افوردانس و توپولوژی در معماری</text>
+        <rect x="750" y="130" width="165" height="55" rx="8" fill="#4A6D58"/>
+        <text x="832" y="155" text-anchor="middle" font-family="Vazirmatn" font-size="11" fill="#FFF">بازتعریف پناهگاه به‌مثابه</text>
+        <text x="832" y="172" text-anchor="middle" font-family="Vazirmatn" font-size="11" fill="#FFF">رابطه موقعیتی و بدنمند</text>
+
+        <rect x="495" y="25" width="215" height="185" rx="14" fill="#EFE6DA" stroke="#B5997E" stroke-width="1.5"/>
+        <text x="602" y="55" text-anchor="middle" font-family="Vazirmatn" font-weight="800" font-size="13.5" fill="#7E644C">بُعد شناختی–سنی</text>
+        <text x="602" y="85" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">تمرکز بر کودکان ۷ تا ۱۲ سال</text>
+        <text x="602" y="105" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">در محیط‌های آموزشی دبستان</text>
+        <rect x="515" y="130" width="175" height="55" rx="8" fill="#8E7258"/>
+        <text x="602" y="155" text-anchor="middle" font-family="Vazirmatn" font-size="11" fill="#FFF">پاسخ به نیاز خلوت، کنترل</text>
+        <text x="602" y="172" text-anchor="middle" font-family="Vazirmatn" font-size="11" fill="#FFF">و قلمروپایی در سن مدرسه</text>
+
+        <rect x="260" y="25" width="215" height="185" rx="14" fill="#DCE6DE" stroke="#4A6D58" stroke-width="1.5"/>
+        <text x="367" y="55" text-anchor="middle" font-family="Vazirmatn" font-weight="800" font-size="13.5" fill="#2F4B3B">بُعد روش‌شناختی</text>
+        <text x="367" y="85" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">تلفیق روایت کودک (تور هدایت‌شده)</text>
+        <text x="367" y="105" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">با مشاهده کنش و تحلیل توپولوژیک</text>
+        <rect x="280" y="130" width="175" height="55" rx="8" fill="#4A6D58"/>
+        <text x="367" y="155" text-anchor="middle" font-family="Vazirmatn" font-size="11" fill="#FFF">کاهش سوگیری بزرگسال‌محور</text>
+        <text x="367" y="172" text-anchor="middle" font-family="Vazirmatn" font-size="11" fill="#FFF">و ثبت تجربه‌های متعارض</text>
+
+        <rect x="25" y="25" width="215" height="185" rx="14" fill="#EFE6DA" stroke="#B5997E" stroke-width="1.5"/>
+        <text x="132" y="55" text-anchor="middle" font-family="Vazirmatn" font-weight="800" font-size="13.5" fill="#7E644C">بُعد کاربردی و طراحی</text>
+        <text x="132" y="85" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">راهنمایی برای طراحی آستانه‌ها،</text>
+        <text x="132" y="105" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">مرزها و فضاهای میانی مدارس</text>
+        <rect x="45" y="130" width="175" height="55" rx="8" fill="#8E7258"/>
+        <text x="132" y="155" text-anchor="middle" font-family="Vazirmatn" font-size="11" fill="#FFF">پشتیبانی از عاملیت انتخاب‌گر</text>
+        <text x="132" y="172" text-anchor="middle" font-family="Vazirmatn" font-size="11" fill="#FFF">کودکان به جای تجویز ایستا</text>
+      </svg>
+    </div>
+  </section>
+
+  <!-- SECTION 5: QUESTIONS & OBJECTIVES -->
+  <section id="sec-questions" class="research-section">
+    <div class="section-header">
+      <div>
+        <span class="sec-num">بخش پنجم</span>
+        <h2>پرسش‌ها و اهداف پژوهش</h2>
+      </div>
+      <span class="section-sub">هم‌راستایی دقیق میان پرسش اصلی، پرسش‌های فرعی، هدف کلان و اهداف عملیاتی</span>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <div class="qg-box">
+          <h4>پرسش اصلی پژوهش</h4>
+          <p>
+            <strong>عاملیت بدنمند کودک چگونه و در تعامل با کدام ویژگی‌ها و روابط سازمان فضایی، به شکل‌گیری تجربه پناهگاه در محیط‌های آموزشی کودکان ۷ تا ۱۲ سال منجر می‌شود؟</strong>
+          </p>
+        </div>
+        <h3>پرسش‌های فرعی</h3>
+        <ul class="sub-list">
+          <li><span class="idx">۱</span><span>کدام ویژگی‌های کالبدی–ادراکی و روابط توپولوژیک (درون/بیرون، مرز، آستانه، محصورشدگی، مجاورت و پیوستگی) در موقعیت‌های پناه‌گونه قابل شناسایی‌اند؟</span></li>
+          <li><span class="idx">۲</span><span>کودکان از طریق چه کنش‌های بدنمند و رفتارهای بازسازمان‌دهی توپولوژیک (ورود، مکث، ایجاد مرز، تغییر محدوده و تنظیم ورود و خروج) این موقعیت‌ها را انتخاب، تجربه یا ترک می‌کنند؟</span></li>
+          <li><span class="idx">۳</span><span>چه تفاوت و نسبت معناداری میان ویژگی‌های کالبدی موقعیت فضایی و معنایی که کودک (به‌ویژه در تجربه‌های متفاوت یا ناخوشایند) به آن نسبت می‌دهد وجود دارد؟</span></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="qg-box">
+          <h4>هدف اصلی پژوهش</h4>
+          <p>
+            <strong>تبیین پدیدارشناختی چگونگی شکل‌گیری تجربه پناهگاه در تعامل میان عاملیت بدنمند کودک و سازمان فضایی محیط‌های آموزشی کودکان ۷ تا ۱۲ سال، و ارائه تصویری نظری از نسبت بدن، عاملیت و سازمان فضا.</strong>
+          </p>
+        </div>
+        <h3>اهداف فرعی</h3>
+        <ul class="sub-list">
+          <li><span class="idx">۱</span><span>شناسایی و مستندسازی ویژگی‌های کالبدی–ادراکی (مقیاس، ارتفاع، میدان دید) موقعیت‌های پناه‌گونه در فضاهای آموزشی.</span></li>
+          <li><span class="idx">۲</span><span>تحلیل روابط توپولوژیک و پیکربندی (مرز، آستانه، پیوستگی و عمق دسترسی) موقعیت‌های پناه‌گونه در پیوند با کل فضا.</span></li>
+          <li><span class="idx">۳</span><span>توصیف و طبقه‌بندی کنش‌های بدنمند و معنابخشی کودک در فرآیند انتخاب، بازسازمان‌دهی، تجربه و ترک پناهگاه.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <figure id="fig-10" class="figure-block landscape">
+      <img src="assets/images/img-under-stair-crawl.jpg" alt="کودک در حال خزیدن در سازه دو دریچه‌ای و نگاه از دریچه دوم" loading="lazy" onerror="handleImgError(this, 'img-under-stair-crawl.jpg')">
+      <figcaption>
+        <strong>شکل ۱۰. ورود، مکث و ترک —</strong>
+        خزیدن زیر سازه و نگاه از دریچه دوم نشان می‌دهد پناهگاه با کنش بدنمند و آستانه‌ها تجربه می‌شود.
+        <span class="ai-conceptual-note">تصویر مفهومی (تولیدشده با هوش مصنوعی)، نه داده میدانی</span>
+      </figcaption>
+    </figure>
+
+    <div class="diagram-wrapper">
+      <div class="diagram-title">
+        <span>دیاگرام ۵-۱: نگاشت تناظر یک‌به‌یک میان پرسش‌ها، اهداف و روش گردآوری داده</span>
+        <span class="badge-type en">Questions-Objectives Alignment Map</span>
+      </div>
+      <svg viewBox="0 0 960 285" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#4A6D58"/>
+          </marker>
+        </defs>
+        <!-- Main Row -->
+        <rect x="650" y="18" width="285" height="54" rx="12" fill="#4A6D58"/>
+        <text x="792" y="42" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="12.5" fill="#FFF">پرسش اصلی: چگونگی شکل‌گیری تجربه پناهگاه</text>
+        <text x="792" y="60" text-anchor="middle" font-family="Vazirmatn" font-size="11" fill="#E6F0E9">در تعامل عاملیت بدنمند کودک و سازمان فضایی</text>
+
+        <rect x="335" y="18" width="285" height="54" rx="12" fill="#7E644C"/>
+        <text x="477" y="42" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="12.5" fill="#FFF">هدف اصلی: تبیین پدیدارشناختی و نظری</text>
+        <text x="477" y="60" text-anchor="middle" font-family="Vazirmatn" font-size="11" fill="#F6EDE3">پیوند بدن زیسته، عاملیت کودک و سازمان فضا</text>
+
+        <rect x="25" y="18" width="280" height="54" rx="12" fill="#2F4B3B"/>
+        <text x="165" y="42" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="12.5" fill="#FFF">راهبرد کلان: پدیدارشناسی تفسیری</text>
+        <text x="165" y="60" text-anchor="middle" font-family="Vazirmatn" font-size="11" fill="#DCE6DE">تلفیق تجربه زیسته کودک + برداشت فضایی</text>
+
+        <line x1="650" y1="45" x2="626" y2="45" stroke="#4A6D58" stroke-width="2" marker-end="url(#arr5)"/>
+        <line x1="335" y1="45" x2="311" y2="45" stroke="#4A6D58" stroke-width="2" marker-end="url(#arr5)"/>
+
+        <!-- Sub 1 -->
+        <rect x="650" y="92" width="285" height="50" rx="10" fill="#EFE6DA" stroke="#B5997E"/>
+        <text x="792" y="121" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">پرسش فرعی ۱: ویژگی‌های کالبدی و روابط توپولوژیک</text>
+
+        <rect x="335" y="92" width="285" height="50" rx="10" fill="#DCE6DE" stroke="#4A6D58"/>
+        <text x="477" y="121" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">هدف فرعی ۱ و ۲: شناسایی و تحلیل توپولوژیک</text>
+
+        <rect x="25" y="92" width="280" height="50" rx="10" fill="#FFFDF9" stroke="#B5997E"/>
+        <text x="165" y="121" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">ابزار ۱: مستندسازی میدانی، گراف اتصال و ایزوویست</text>
+
+        <line x1="650" y1="117" x2="626" y2="117" stroke="#7E644C" stroke-width="1.8" marker-end="url(#arr5)"/>
+        <line x1="335" y1="117" x2="311" y2="117" stroke="#7E644C" stroke-width="1.8" marker-end="url(#arr5)"/>
+
+        <!-- Sub 2 -->
+        <rect x="650" y="156" width="285" height="50" rx="10" fill="#EFE6DA" stroke="#B5997E"/>
+        <text x="792" y="185" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">پرسش فرعی ۲: کنش‌های انتخاب، تنظیم و بازسازمان‌دهی</text>
+
+        <rect x="335" y="156" width="285" height="50" rx="10" fill="#DCE6DE" stroke="#4A6D58"/>
+        <text x="477" y="185" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">هدف فرعی ۳: توصیف کنش‌های بدنمند کودک</text>
+
+        <rect x="25" y="156" width="280" height="50" rx="10" fill="#FFFDF9" stroke="#B5997E"/>
+        <text x="165" y="185" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">ابزار ۲: مشاهده رفتار در بازی آزاد و رفتارنگاری</text>
+
+        <line x1="650" y1="181" x2="626" y2="181" stroke="#7E644C" stroke-width="1.8" marker-end="url(#arr5)"/>
+        <line x1="335" y1="181" x2="311" y2="181" stroke="#7E644C" stroke-width="1.8" marker-end="url(#arr5)"/>
+
+        <!-- Sub 3 -->
+        <rect x="650" y="220" width="285" height="50" rx="10" fill="#EFE6DA" stroke="#B5997E"/>
+        <text x="792" y="249" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">پرسش فرعی ۳: نسبت کالبد فضا و معنای زیسته کودک</text>
+
+        <rect x="335" y="220" width="285" height="50" rx="10" fill="#DCE6DE" stroke="#4A6D58"/>
+        <text x="477" y="249" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">سنتز نهایی: چارچوب طراحی معماری کودک‌محور</text>
+
+        <rect x="25" y="220" width="280" height="50" rx="10" fill="#FFFDF9" stroke="#B5997E"/>
+        <text x="165" y="249" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">ابزار ۳: تور هدایت‌شده توسط کودک، نقاشی و مصاحبه</text>
+
+        <line x1="650" y1="245" x2="626" y2="245" stroke="#7E644C" stroke-width="1.8" marker-end="url(#arr5)"/>
+        <line x1="335" y1="245" x2="311" y2="245" stroke="#7E644C" stroke-width="1.8" marker-end="url(#arr5)"/>
+      </svg>
+    </div>
+
+    <div id="diag-h" class="research-diagram-card">
+      <div class="diagram-title">
+        <span>دیاگرام ح: شماتیک هدف اصلی و اهداف اختصاصی</span>
+        <span class="badge-type en">Diagram H • Main & Specific Goals</span>
+      </div>
+      <div class="diagram-img-wrap" onclick="openLightbox('assets/images/diag-H-goal-puzzle.jpg', 'دیاگرام ح: شماتیک هدف اصلی و اهداف اختصاصی')">
+        <img src="assets/images/diag-H-goal-puzzle.jpg" alt="شماتیک پازلی هدف اصلی پژوهش و اهداف اختصاصی آن" loading="lazy" onerror="handleImgError(this, 'diag-H-goal-puzzle.jpg')">
+        <span class="zoom-hint">🔍 برای بزرگ‌نمایی کلیک کنید</span>
+      </div>
+      <p class="diagram-desc">
+        در این شماتیک پازلی، هدف اصلی (چگونگی تجربه و بازسازمان‌دهی روابط توپولوژیک از مسیر ادراک و عاملیت بدنمند کودک در تشخیص یا پدیدآوردن پناهگاه) در بالا و اهداف اختصاصی در قالب قطعه‌های پازل در پایین نمایش داده شده‌اند.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 6: LITERATURE REVIEW & COMPREHENSIVE TABLE -->
+  <section id="sec-background" class="research-section">
+    <div class="section-header">
+      <div>
+        <span class="sec-num">بخش ششم</span>
+        <h2>پیشینه پژوهش و جدول جامع منابع (مقالات، کتاب‌ها و پایان‌نامه‌ها)</h2>
+      </div>
+      <span class="section-sub">بررسی پنج محور ادبیات نظری و تجربی همراه با بانک جامع طبقه‌بندی‌شده منابع</span>
+    </div>
+
+    <p>
+      پیشینه این پژوهش در پنج محور به هم پیوسته سازمان‌دهی شده است: <strong>نخست</strong>، بدنمندی و فضامندی در پدیدارشناسی <span class="cite">Merleau-Ponty (2010, 2012)</span> و شارحان معاصر آن که عمق زیسته، طرح‌واره بدنی و قصدآمیزی حرکتی را بنیان سکونت در فضا می‌دانند <span class="cite">(Vető, 2008; Seamon, 2023, 2024; Hale, 2017; Welsh, 2015)</span>. <strong>دوم</strong>، تحول درک فضایی کودک و فرضیه تقدم توپولوژیک <span class="cite">Piaget & Inhelder (1956)</span> همراه با بازآزمون‌ها و نقدهای تجربی بعدی که ضرورت تفکیک توپولوژی تحلیلی از هندسه اقلیدسی را نشان می‌دهند <span class="cite">(Lovell, 1959; Fisher, 1965; Cousins & Abravanel, 1971; Yousif et al., 2025)</span>.
+    </p>
+    <p>
+      <strong>سوم</strong>، کاربرد توپولوژی و مفهوم آستانه در فلسفه فضا و نظریه معماری <span class="cite">(Kantor, 2005; Teyssot, 2013; Dragišić, 2024; Vakalopoulos, 2016)</span>. <strong>چهارم</strong>، تبارشناسی پناهگاه از نظریه چشم‌انداز–پناهگاه <span class="cite">Appleton (1975)</span> و فراتحلیل‌های انتقادی آن <span class="cite">(Dosen & Ostwald, 2016; Senoglu et al., 2018)</span> تا مطالعات مکان‌های ویژه و مخفیگاه‌سازی کودکان <span class="cite">(Sobel, 1993/2002; Colwell et al., 2016; Moore, 2014; Green, 2018; Wenger et al., 2023)</span>. <strong>پنجم</strong>، قابلیت‌های محیطی و محیط کودک‌دوست <span class="cite">(Gibson, 1979; Heft, 1989; Kyttä, 2004; Lerstrup & Konijnendijk van den Bosch, 2017; Pairman, 2021)</span> و پژوهش‌های فارسی مرتبط با فضای اجتماعی، ادراک بدنمند و فراهم‌سازی‌های یادگیری کودکان <span class="cite">(محمدی و اداک، ۱۳۹۵؛ کریمی ترشیزی و یعقوبی بجمعه، ۱۳۹۷؛ بهروز و ضرغامی، ۱۴۰۰؛ مردوخی و همکاران، ۱۴۰۳)</span>.
+    </p>
+
+    <figure id="fig-11" class="figure-block landscape">
+      <img src="assets/images/img-wave-wall-courtyard.jpg" alt="کودک در محصوریت دیواره موج‌دار چوبی رو به حیاط" loading="lazy" onerror="handleImgError(this, 'img-wave-wall-courtyard.jpg')">
+      <figcaption>
+        <strong>شکل ۱۱. چشم‌انداز–پناهگاه —</strong>
+        محصوریت کامل همراه با دید به حیاط (Appleton, 1975)؛ مثالی برای بحث انتقادی Dosen &amp; Ostwald (2016) درباره عمومیت‌پذیری این نظریه.
+        <span class="ai-conceptual-note">تصویر مفهومی (تولیدشده با هوش مصنوعی)، نه داده میدانی</span>
+      </figcaption>
+    </figure>
+
+    <div class="diagram-wrapper" style="margin-bottom: 24px;">
+      <div class="diagram-title">
+        <span>دیاگرام ۶-۱: ساختار پنج‌محوری پیشینه پژوهش و هم‌گرایی آن‌ها به سوی شکاف پژوهشی</span>
+        <span class="badge-type en">5-Axis Literature Architecture</span>
+      </div>
+      <svg viewBox="0 0 960 250" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#4A6D58"/>
+          </marker>
+        </defs>
+        <rect x="780" y="18" width="165" height="110" rx="12" fill="#DCE6DE" stroke="#4A6D58"/>
+        <text x="862" y="42" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="12" fill="#2F4B3B">محور ۱: بدن زیسته</text>
+        <text x="862" y="64" text-anchor="middle" font-family="Vazirmatn" font-size="10.5" fill="#2A2521">مرلوپونتی، سیمون، هیل</text>
+        <text x="862" y="83" text-anchor="middle" font-family="Vazirmatn" font-size="10.5" fill="#2A2521">مونی، جکسون، ولش</text>
+        <text x="862" y="102" text-anchor="middle" font-family="Vazirmatn" font-size="10.5" fill="#2A2521">مردوخی و همکاران</text>
+
+        <rect x="595" y="18" width="165" height="110" rx="12" fill="#EFE6DA" stroke="#B5997E"/>
+        <text x="677" y="42" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="12" fill="#7E644C">محور ۲: درک فضایی کودک</text>
+        <text x="677" y="64" text-anchor="middle" font-family="Vazirmatn" font-size="10.5" fill="#2A2521">پیاژه و اینهلدر (۱۹۵۶)</text>
+        <text x="677" y="83" text-anchor="middle" font-family="Vazirmatn" font-size="10.5" fill="#2A2521">لول، فیشر، یوسف (۲۰۲۵)</text>
+        <text x="677" y="102" text-anchor="middle" font-family="Vazirmatn" font-size="10.5" fill="#2A2521">لی و اسپلک (۲۰۰۸)</text>
+
+        <rect x="410" y="18" width="165" height="110" rx="12" fill="#DCE6DE" stroke="#4A6D58"/>
+        <text x="492" y="42" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="12" fill="#2F4B3B">محور ۳: توپولوژی و فضا</text>
+        <text x="492" y="64" text-anchor="middle" font-family="Vazirmatn" font-size="10.5" fill="#2A2521">کانتور، تیسو، دراگیشیچ</text>
+        <text x="492" y="83" text-anchor="middle" font-family="Vazirmatn" font-size="10.5" fill="#2A2521">هیلیر (نحو فضا)، واکالوپولوس</text>
+        <text x="492" y="102" text-anchor="middle" font-family="Vazirmatn" font-size="10.5" fill="#2A2521">محمدی و اداک</text>
+
+        <rect x="225" y="18" width="165" height="110" rx="12" fill="#EFE6DA" stroke="#B5997E"/>
+        <text x="307" y="42" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="12" fill="#7E644C">محور ۴: پناه و مخفیگاه</text>
+        <text x="307" y="64" text-anchor="middle" font-family="Vazirmatn" font-size="10.5" fill="#2A2521">اپلتون، دوزن و اوستوالد</text>
+        <text x="307" y="83" text-anchor="middle" font-family="Vazirmatn" font-size="10.5" fill="#2A2521">سوبل، کالول، مور، گرین</text>
+        <text x="307" y="102" text-anchor="middle" font-family="Vazirmatn" font-size="10.5" fill="#2A2521">ونگر و همکاران (۲۰۲۳، ۲۰۲۴)</text>
+
+        <rect x="25" y="18" width="180" height="110" rx="12" fill="#DCE6DE" stroke="#4A6D58"/>
+        <text x="115" y="42" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="12" fill="#2F4B3B">محور ۵: قابلیت و عاملیت</text>
+        <text x="115" y="64" text-anchor="middle" font-family="Vazirmatn" font-size="10.5" fill="#2A2521">گیبسون، هفت، کیتا، پیرمن</text>
+        <text x="115" y="83" text-anchor="middle" font-family="Vazirmatn" font-size="10.5" fill="#2A2521">ویتاگن، سگوندو-اورتین</text>
+        <text x="115" y="102" text-anchor="middle" font-family="Vazirmatn" font-size="10.5" fill="#2A2521">بهروز و ضرغامی (۱۴۰۰)</text>
+
+        <line x1="862" y1="128" x2="540" y2="178" stroke="#4A6D58" stroke-width="1.6" marker-end="url(#arr6)"/>
+        <line x1="677" y1="128" x2="515" y2="178" stroke="#4A6D58" stroke-width="1.6" marker-end="url(#arr6)"/>
+        <line x1="492" y1="128" x2="492" y2="178" stroke="#4A6D58" stroke-width="1.6" marker-end="url(#arr6)"/>
+        <line x1="307" y1="128" x2="465" y2="178" stroke="#4A6D58" stroke-width="1.6" marker-end="url(#arr6)"/>
+        <line x1="115" y1="128" x2="440" y2="178" stroke="#4A6D58" stroke-width="1.6" marker-end="url(#arr6)"/>
+
+        <rect x="190" y="182" width="600" height="48" rx="24" fill="#4A6D58"/>
+        <text x="490" y="211" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="13" fill="#FFF">تلاقی شکاف چهارگانه: پدیدارشناسی بدنمند × عاملیت کودک × روابط توپولوژیک × پناهگاه در مدرسه</text>
+      </svg>
+    </div>
+
+    <h3>جدول جامع پیشینه (مقالات لاتین، مقالات فارسی، کتاب‌ها و پایان‌نامه‌ها)</h3>
+    <div class="table-controls">
+      <input type="text" id="litSearch" class="search-input" placeholder="جست‌وجو در نویسنده، عنوان اثر، سال، روش یا یافته کلیدی...">
+      <button class="filter-btn active" data-filter="all">همه منابع</button>
+      <button class="filter-btn" data-filter="en">مقالات خارجی</button>
+      <button class="filter-btn" data-filter="fa">مقالات فارسی</button>
+      <button class="filter-btn" data-filter="book">کتاب‌ها و گزارش‌ها</button>
+      <button class="filter-btn" data-filter="thesis">پایان‌نامه‌ها و رساله‌ها</button>
+    </div>
+
+    <div class="table-scroll" style="max-height: 540px;">
+      <table id="litTable">
+        <thead>
+          <tr>
+            <th>ردیف</th>
+            <th>نوع اثر</th>
+            <th>نویسنده و سال</th>
+            <th>عنوان اثر / منبع</th>
+            <th>روش / رویکرد</th>
+            <th>یافته و ارتباط با پژوهش</th>
+          </tr>
+        </thead>
+        <tbody id="litTableBody">
+          <!-- Populated dynamically by JS with all papers, books, and theses from user's files -->
+        </tbody>
+      </table>
+    </div>
+
+    <div id="diag-i" class="research-diagram-card">
+      <div class="diagram-title">
+        <span>دیاگرام ط: نسبت موضوع پژوهش با ادبیات و مقالات موجود</span>
+        <span class="badge-type en">Diagram I • Literature Positioning</span>
+      </div>
+      <div class="diagram-img-wrap" onclick="openLightbox('assets/images/diag-I-literature-relation.jpg', 'دیاگرام ط: نسبت موضوع پژوهش با ادبیات و مقالات موجود')">
+        <img src="assets/images/diag-I-literature-relation.jpg" alt="مقایسه ادبیات و رویکردهای موجود با جایگاه و پیوند این پژوهش در چهار ردیف" loading="lazy" onerror="handleImgError(this, 'diag-I-literature-relation.jpg')">
+        <span class="zoom-hint">🔍 برای بزرگ‌نمایی کلیک کنید</span>
+      </div>
+      <p class="diagram-desc">
+        این دیاگرام در چهار ردیف نشان می‌دهد ادبیات موجود (تمرکز بر فرم کالبدی پناهگاه، مراحل شناختی منسجم پیاژه، مطالعه جداگانه شناخت فضایی، عاملیت و مخفیگاه‌سازی، و مشاهده بیرونی یا ابزارهای کمی) در این پژوهش به چه جایگاهی می‌رسد: پناهگاه به‌مثابه رابطه بدنمند، تمرکز بر بازسازمان‌دهی توپولوژیک، پیوند بدنمندی و عاملیت و توپولوژی، و ترکیب روش کیفی با فاز کمی مکمل.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 7: MASTER COMPLETE DIAGRAM -->
+  <section id="sec-master-diagram" class="research-section">
+    <div class="section-header">
+      <div>
+        <span class="sec-num">بخش هفتم</span>
+        <h2>دیاگرام جامع و یکپارچه معماری پژوهش</h2>
+      </div>
+      <span class="section-sub">مدل کلان پیوند مبانی فلسفی، متغیرهای فضایی–بدنمند، متدولوژی کیفی–ترکیبی و دستاورد طراحی</span>
+    </div>
+
+    <a href="#final-conceptual-framework" class="anchor-jump-btn">چارچوب مفهومی نهایی ↓</a>
+
+    <p>
+      دیاگرام جامع زیر کل زیست‌بوم نظری، متدولوژیک و عملیاتی این پژوهش را در یک نما گرد هم می‌آورد: از لایه هستی‌شناسی رابطه‌ای و مبانی نظری پنج‌گانه تا سازوکار میانجی «ادراک بدنمند و عاملیت کودک»، شاخص‌های رفتاری «بازسازمان‌دهی توپولوژیک»، راهبرد گردآوری داده کودک‌محور و در نهایت بازاندیشی در طراحی فضاهای آموزشی کودکان ۷ تا ۱۲ ساله.
+    </p>
+
+    <div id="diag-d" class="research-diagram-card">
+      <div class="diagram-title">
+        <span>دیاگرام د: نقشه تحول و تحقق چارچوب پژوهش</span>
+        <span class="badge-type en">Diagram D • Evolution & Realization Map</span>
+      </div>
+      <div class="diagram-img-wrap" onclick="openLightbox('assets/images/diag-D-evolution.png', 'دیاگرام د: نقشه تحول و تحقق چارچوب پژوهش')">
+        <img src="assets/images/diag-D-evolution.png" alt="نقشه تحول و تحقق چارچوب پژوهش از نقد وضع موجود تا تدوین پروتکل میدانی" loading="lazy" onerror="handleImgError(this, 'diag-D-evolution.png')">
+        <span class="zoom-hint">🔍 برای بزرگ‌نمایی کلیک کنید</span>
+      </div>
+      <p class="diagram-desc">
+        این نقشه مسیر تحول پژوهش را از وضع موجود و نقد رویکردهای سنتی (تقلیل فضا به هندسه اقلیدسی و نادیده‌گرفتن بدن زیسته) تا فرآیند واسط بازسازمان‌دهی توپولوژیک و چارچوب نهایی کشف و تبیین نشان می‌دهد. این سیر همچنین گذار پارادایمی از کالبد ایستا به رابطه بدنمند و گام بعدی پژوهش یعنی تدوین پروتکل میدانی را مستند می‌سازد.
+      </p>
+    </div>
+
+    <div class="diagram-wrapper">
+      <div class="diagram-title">
+        <span>دیاگرام ۷-۱: مدل جامع مفهومی، متدولوژیک و عملیاتی پژوهش</span>
+        <span class="badge-type en">Master Integrated Research Framework</span>
+      </div>
+      <svg viewBox="0 0 1000 440" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#4A6D58"/>
+          </marker>
+          <marker id="arr7b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#7E644C"/>
+          </marker>
+        </defs>
+
+        <!-- Layer 1: Philosophical & Paradigm Base -->
+        <rect x="20" y="15" width="960" height="62" rx="14" fill="#2F4B3B"/>
+        <text x="500" y="40" text-anchor="middle" font-family="Vazirmatn" font-weight="800" font-size="14" fill="#FFFFFF">لایه اول: پارادایم تفسیری–پدیدارشناختی و هستی‌شناسی رابطه‌ای</text>
+        <text x="500" y="62" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#DCE6DE">آنتیولوژی: نسبی‌گرایی رابطه‌ای • اپیستمولوژی: تعاملی–بدنمند • آکسیولوژی: کودک‌محور و ارزش‌مدار (Merleau-Ponty, 2012; Gibson, 1979)</text>
+
+        <line x1="500" y1="77" x2="500" y2="100" stroke="#4A6D58" stroke-width="2.2" marker-end="url(#arr7)"/>
+
+        <!-- Layer 2: Core Theoretical & Spatial Mechanism -->
+        <rect x="680" y="105" width="300" height="150" rx="16" fill="#EFE6DA" stroke="#B5997E" stroke-width="1.8"/>
+        <text x="830" y="132" text-anchor="middle" font-family="Vazirmatn" font-weight="800" font-size="13.5" fill="#7E644C">۱. سازمان فضایی و روابط توپولوژیک</text>
+        <text x="830" y="156" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">• روابط توپولوژیک: درون/بیرون، مرز، آستانه،</text>
+        <text x="830" y="176" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">  محصورشدگی، مجاورت، پیوستگی و عمق</text>
+        <text x="830" y="198" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">• ویژگی‌های هندسی–ادراکی: ارتفاع، مقیاس بدن،</text>
+        <text x="830" y="218" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">  میدان دید (Isovist) و اتصال (Space Syntax)</text>
+        <text x="830" y="240" text-anchor="middle" font-family="Vazirmatn" font-weight="600" font-size="11.5" fill="#7E644C">بستر: کلاس، زیر پله، آستانه و لبه حیاط</text>
+
+        <rect x="345" y="105" width="305" height="150" rx="16" fill="#DCE6DE" stroke="#4A6D58" stroke-width="2"/>
+        <text x="497" y="132" text-anchor="middle" font-family="Vazirmatn" font-weight="800" font-size="13.5" fill="#2F4B3B">۲. حلقه میانجی: بدنمندی و عاملیت کودک</text>
+        <text x="497" y="156" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">• ادراک بدنمند: لمس، جاگیری، طرح‌واره بدنی</text>
+        <text x="497" y="176" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">• عاملیت فضایی: انتخاب، آغاز، تصرف و تنظیم کنش</text>
+        <text x="497" y="198" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="12" fill="#2F4B3B">• شاخص‌های بازسازمان‌دهی توپولوژیک:</text>
+        <text x="497" y="218" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">  ایجاد مرز + تغییر محدوده درون/بیرون +</text>
+        <text x="497" y="236" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">  تنظیم امکان ورود و خروج (ساخت و اتخاذ نیچ)</text>
+
+        <rect x="20" y="105" width="295" height="150" rx="16" fill="#EFE6DA" stroke="#B5997E" stroke-width="1.8"/>
+        <text x="167" y="132" text-anchor="middle" font-family="Vazirmatn" font-weight="800" font-size="13.5" fill="#7E644C">۳. تجربه زیسته پناهگاه (پدیده نهایی)</text>
+        <text x="167" y="158" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">• احساس امنیت روانی و بدنی</text>
+        <text x="167" y="180" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">• خلوت انتخابی و رهایی از نظارت تحمیلی</text>
+        <text x="167" y="202" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">• کنترل بر تعامل اجتماعی و دیدپذیری</text>
+        <text x="167" y="224" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">• تعلق به مکان و ثبت تجربه‌های متعارض</text>
+
+        <line x1="680" y1="180" x2="656" y2="180" stroke="#4A6D58" stroke-width="2.5" marker-end="url(#arr7)"/>
+        <line x1="345" y1="180" x2="321" y2="180" stroke="#4A6D58" stroke-width="2.5" marker-end="url(#arr7)"/>
+
+        <!-- Layer 3: Methodology -->
+        <line x1="500" y1="255" x2="500" y2="280" stroke="#7E644C" stroke-width="2.2" marker-end="url(#arr7b)"/>
+        <rect x="20" y="285" width="960" height="68" rx="14" fill="#FAF6F0" stroke="#7E644C" stroke-width="1.5"/>
+        <text x="500" y="310" text-anchor="middle" font-family="Vazirmatn" font-weight="800" font-size="13.5" fill="#7E644C">لایه سوم: روش‌شناسی کیفی کودک‌محور با پشتوانه سنجش پیکربندی (فاز ۱ کیفی + فاز ۲ مکمل)</text>
+        <text x="500" y="334" text-anchor="middle" font-family="Vazirmatn" font-size="12" fill="#2A2521">مشاهده مشارکتی بازی آزاد • تور هدایت‌شده توسط کودک و پیاده‌روی گفت‌وگومحور • نقاشی و مصاحبه نیمه‌ساختاریافته • رفتارنگاری و سینتکس فضا</text>
+
+        <!-- Layer 4: Output -->
+        <line x1="500" y1="353" x2="500" y2="375" stroke="#4A6D58" stroke-width="2.2" marker-end="url(#arr7)"/>
+        <rect x="120" y="378" width="760" height="46" rx="23" fill="#4A6D58"/>
+        <text x="500" y="406" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="13" fill="#FFFFFF">دستاورد نهایی: چارچوب نظری و راهنمای طراحی آستانه‌ها و مرزهای پناه‌آفرین در معماری آموزشی کودکان ۷ تا ۱۲ سال</text>
+      </svg>
+    </div>
+
+    <div id="final-conceptual-framework" class="research-diagram-card featured-framework">
+      <span class="featured-subtitle">چارچوب مفهومی نهایی پژوهش — خروجی اصلی پژوهش</span>
+      <div class="diagram-title">
+        <span>دیاگرام ه: چارچوب مفهومی عاملیت بدنمند کودکان و تجربه پناهگاه در فضاهای آموزشی</span>
+        <span class="badge-type en">Diagram E • Final Conceptual Framework</span>
+      </div>
+      <div class="diagram-img-wrap" onclick="openLightbox('assets/images/diag-E-framework.png', 'دیاگرام ه: چارچوب مفهومی نهایی پژوهش')">
+        <img src="assets/images/diag-E-framework.png" alt="چارچوب مفهومی نهایی پژوهش: متغیر مستقل، میانجی‌ها، فرآیند واسط و متغیر وابسته تجربه پناهگاه" loading="lazy" onerror="handleImgError(this, 'diag-E-framework.png')">
+        <span class="zoom-hint">🔍 برای بزرگ‌نمایی کلیک کنید</span>
+      </div>
+      <p class="diagram-desc">
+        روابط توپولوژی محیط، ادراک بدنمند، عاملیت فضایی و تجربه پناهگاه (متغیرهای مستقل، میانجی و وابسته) در این چارچوب جمع‌بندی شده‌اند. این مدل چگونگی پیوند متغیر مستقل روابط توپولوژیک محیط با میانجی‌های ادراک بدنمند و عاملیت فضایی کودک و فرآیند واسط بازسازمان‌دهی توپولوژیک را در شکل‌گیری تجربه پناهگاه (امنیت، خلوت، کنترل و تعلق) تبیین می‌کند.
+      </p>
+    </div>
+
+    <div id="diag-j" class="research-diagram-card">
+      <div class="diagram-title">
+        <span>دیاگرام ی: ارتباط متغیرها، شاخص‌های عملیاتی و هفت حوزه موضوعی (A تا G)</span>
+        <span class="badge-type en">Diagram J • Variables, Indicators & Domains</span>
+      </div>
+      <div class="diagram-img-wrap" onclick="openLightbox('assets/images/diag-J-variables-indicators.jpg', 'دیاگرام ی: ارتباط متغیرها، شاخص‌های عملیاتی و هفت حوزه موضوعی (A تا G)')">
+        <img src="assets/images/diag-J-variables-indicators.jpg" alt="نگاشت پنج متغیر کلیدی پژوهش به شاخص‌های عملیاتی و خوشه‌های هفت‌گانه ادبیات" loading="lazy" onerror="handleImgError(this, 'diag-J-variables-indicators.jpg')">
+        <span class="zoom-hint">🔍 برای بزرگ‌نمایی کلیک کنید</span>
+      </div>
+      <p class="diagram-desc">
+        این نگاشت سه‌ستونه پنج متغیر کلیدی پژوهش (مستقل، دو میانجی، فرایند واسط و وابسته) را به شاخص‌های عملیاتی و رفتاری و سپس به خوشه‌های موضوعی ادبیات (حوزه‌های A تا G) پیوند می‌دهد.
+      </p>
+    </div>
+
+    <div id="diag-k" class="research-diagram-card">
+      <div class="diagram-title">
+        <span>دیاگرام ک: روند چهارگامه پژوهش کیفی و فاز کمی مکمل</span>
+        <span class="badge-type en">Diagram K • Four-Step Method</span>
+      </div>
+      <div class="diagram-img-wrap" onclick="openLightbox('assets/images/diag-K-method-four-steps.jpg', 'دیاگرام ک: روند چهارگامه پژوهش کیفی و فاز کمی مکمل')">
+        <img src="assets/images/diag-K-method-four-steps.jpg" alt="روند چهارگامه پژوهش کیفی تفسیری–پدیدارشناختی همراه با فاز کمی مکمل" loading="lazy" onerror="handleImgError(this, 'diag-K-method-four-steps.jpg')">
+        <span class="zoom-hint">🔍 برای بزرگ‌نمایی کلیک کنید</span>
+      </div>
+      <p class="diagram-desc">
+        این دیاگرام چهار گام پژوهش را نشان می‌دهد: تدوین چارچوب نظری، عملیاتی‌سازی شاخص‌های بازسازمان‌دهی توپولوژیک، گردآوری و تحلیل کیفی داده‌ها در محیط بازی و پیشنهاد چارچوب بازاندیشی پناهگاه در معماری کودک‌محور. فاز کمی مکمل (رفتارنگاری، نحو فضا، پرسشنامه و ردیابی مسیر) در کنار آن و با حفظ صدای کودک و وفاداری به پارادایم تفسیرگرایی قرار دارد.
+      </p>
+    </div>
+
+    <div id="diag-l" class="research-diagram-card">
+      <div class="diagram-title">
+        <span>دیاگرام ل: دسته‌بندی جامع پروژه پژوهش</span>
+        <span class="badge-type en">Diagram L • Project Mind Map</span>
+      </div>
+      <div class="diagram-img-wrap" onclick="openLightbox('assets/images/diag-L-project-mindmap.jpg', 'دیاگرام ل: دسته‌بندی جامع پروژه پژوهش')">
+        <img src="assets/images/diag-L-project-mindmap.jpg" alt="نقشه ذهنی دسته‌بندی جامع پروژه شامل مبانی نظری، پارادایم و روش، فرایند پژوهش و منابع" loading="lazy" onerror="handleImgError(this, 'diag-L-project-mindmap.jpg')">
+        <span class="zoom-hint">🔍 برای بزرگ‌نمایی کلیک کنید</span>
+      </div>
+      <p class="diagram-desc">
+        این نقشه ذهنی کل پروژه را در چهار شاخه دسته‌بندی می‌کند: مبانی نظری، پارادایم و روش تحقیق، فرایند مرحله‌ای پژوهش و ابزارها، و منابع و اسناد پیوست (بیان مسئله، پرسش اصلی و اهمیت تحقیق).
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 8: CITATION NETWORK (LITMAPS / RESEARCH RABBIT) -->
+  <section id="sec-litmaps" class="research-section">
+    <div class="section-header">
+      <div>
+        <span class="sec-num">بخش هشتم</span>
+        <h2>نگاشت شبکه‌ای و تحلیل نزدیکی–دوری مقالات (الگوی ResearchRabbit و Litmaps)</h2>
+      </div>
+      <span class="section-sub">بررسی خوشه‌های هم‌استنادی، میزان نزدیکی مفهومی به هسته پژوهش و حلقه‌های اتصال بین‌رشته‌ای</span>
+    </div>
+
+    <p>
+      بر اساس تحلیل شبکه‌های استنادی و خوشه‌بندی مفهومی مشابه ابزارهای <strong>Litmaps</strong> و <strong>ResearchRabbit</strong>، ادبیات این حوزه در چهار خوشه اصلی آرایش یافته است: (۱) خوشه فلسفی–پدیدارشناختی با محوریت <span class="cite">Merleau-Ponty (2012)</span> و <span class="cite">Seamon (2024)</span>، (۲) خوشه بوم‌شناختی–عاملیت با محوریت <span class="cite">Gibson (1979)</span>، <span class="cite">Kyttä (2004)</span> و <span class="cite">Segundo-Ortin (2020)</span>، (۳) خوشه توپولوژی و پیکربندی فضا با محوریت <span class="cite">Piaget & Inhelder (1956)</span> و <span class="cite">Hillier (1996)</span>، و (۴) خوشه مطالعات تجربی پناهگاه و مخفیگاه کودک با محوریت <span class="cite">Appleton (1975)</span>، <span class="cite">Dosen & Ostwald (2016)</span> و <span class="cite">Wenger et al. (2024)</span>. روی هر گره در نمودار زیر کلیک کنید تا میزان نزدیکی و نقش آن را ببینید.
+    </p>
+
+    <div class="network-layout">
+      <div class="diagram-wrapper" style="margin-top:0;">
+        <div class="diagram-title">
+          <span>دیاگرام ۸-۱: گراف تعاملی خوشه‌های استنادی و فاصله مفهومی تا هسته پژوهش</span>
+          <span class="badge-type en">Interactive Citation Graph</span>
+        </div>
+        <svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg">
+          <!-- Concentric Proximity Rings -->
+          <circle cx="320" cy="190" r="170" fill="none" stroke="#D5C5B3" stroke-dasharray="5 5"/>
+          <circle cx="320" cy="190" r="112" fill="none" stroke="#9AB3A2" stroke-dasharray="4 4"/>
+          <circle cx="320" cy="190" r="55" fill="#DCE6DE" stroke="#4A6D58" stroke-width="2"/>
+          <text x="320" y="186" text-anchor="middle" font-family="Vazirmatn" font-weight="800" font-size="11.5" fill="#2F4B3B">هسته پژوهش</text>
+          <text x="320" y="202" text-anchor="middle" font-family="Vazirmatn" font-size="9.5" fill="#2F4B3B">تلاقی ۴ حوزه</text>
+
+          <!-- Links -->
+          <line x1="320" y1="190" x2="420" y2="120" stroke="#4A6D58" stroke-width="2"/>
+          <line x1="320" y1="190" x2="215" y2="125" stroke="#4A6D58" stroke-width="2"/>
+          <line x1="320" y1="190" x2="415" y2="265" stroke="#7E644C" stroke-width="2"/>
+          <line x1="320" y1="190" x2="220" y2="265" stroke="#7E644C" stroke-width="2"/>
+          <line x1="420" y1="120" x2="520" y2="75" stroke="#9AB3A2" stroke-width="1.5"/>
+          <line x1="420" y1="120" x2="545" y2="165" stroke="#9AB3A2" stroke-width="1.5"/>
+          <line x1="215" y1="125" x2="115" y2="80" stroke="#9AB3A2" stroke-width="1.5"/>
+          <line x1="215" y1="125" x2="95" y2="175" stroke="#9AB3A2" stroke-width="1.5"/>
+          <line x1="415" y1="265" x2="525" y2="315" stroke="#D5C5B3" stroke-width="1.5"/>
+          <line x1="220" y1="265" x2="110" y2="315" stroke="#D5C5B3" stroke-width="1.5"/>
+          <line x1="420" y1="120" x2="215" y2="125" stroke="#B5997E" stroke-dasharray="3 3"/>
+
+          <!-- Nodes -->
+          <g class="graph-node" onclick="showNodeInfo('wenger')">
+            <circle cx="420" cy="120" r="26" fill="#4A6D58"/>
+            <text x="420" y="118" text-anchor="middle" font-family="Inter" font-weight="700" font-size="10" fill="#FFF">Wenger</text>
+            <text x="420" y="130" text-anchor="middle" font-family="Inter" font-size="9" fill="#DCE6DE">2023/24</text>
+          </g>
+
+          <g class="graph-node" onclick="showNodeInfo('segundo')">
+            <circle cx="215" cy="125" r="26" fill="#4A6D58"/>
+            <text x="215" y="123" text-anchor="middle" font-family="Inter" font-weight="700" font-size="9.5" fill="#FFF">Segundo</text>
+            <text x="215" y="135" text-anchor="middle" font-family="Inter" font-size="9" fill="#DCE6DE">2020</text>
+          </g>
+
+          <g class="graph-node" onclick="showNodeInfo('merleau')">
+            <circle cx="520" cy="75" r="24" fill="#2F4B3B"/>
+            <text x="520" y="73" text-anchor="middle" font-family="Inter" font-weight="700" font-size="9.5" fill="#FFF">Merleau</text>
+            <text x="520" y="85" text-anchor="middle" font-family="Inter" font-size="8.5" fill="#DCE6DE">1945/2012</text>
+          </g>
+
+          <g class="graph-node" onclick="showNodeInfo('jelic')">
+            <circle cx="545" cy="165" r="22" fill="#7FA08B"/>
+            <text x="545" y="163" text-anchor="middle" font-family="Inter" font-weight="700" font-size="9.5" fill="#FFF">Jelić</text>
+            <text x="545" y="175" text-anchor="middle" font-family="Inter" font-size="8.5" fill="#FFF">2016</text>
+          </g>
+
+          <g class="graph-node" onclick="showNodeInfo('kytta')">
+            <circle cx="115" cy="80" r="24" fill="#2F4B3B"/>
+            <text x="115" y="78" text-anchor="middle" font-family="Inter" font-weight="700" font-size="10" fill="#FFF">Kyttä</text>
+            <text x="115" y="90" text-anchor="middle" font-family="Inter" font-size="8.5" fill="#DCE6DE">2004</text>
+          </g>
+
+          <g class="graph-node" onclick="showNodeInfo('gibson')">
+            <circle cx="95" cy="175" r="22" fill="#7FA08B"/>
+            <text x="95" y="173" text-anchor="middle" font-family="Inter" font-weight="700" font-size="9.5" fill="#FFF">Gibson</text>
+            <text x="95" y="185" text-anchor="middle" font-family="Inter" font-size="8.5" fill="#FFF">1979</text>
+          </g>
+
+          <g class="graph-node" onclick="showNodeInfo('hillier')">
+            <circle cx="415" cy="265" r="25" fill="#7E644C"/>
+            <text x="415" y="263" text-anchor="middle" font-family="Inter" font-weight="700" font-size="10" fill="#FFF">Hillier</text>
+            <text x="415" y="275" text-anchor="middle" font-family="Inter" font-size="8.5" fill="#EFE6DA">1996</text>
+          </g>
+
+          <g class="graph-node" onclick="showNodeInfo('piaget')">
+            <circle cx="525" cy="315" r="23" fill="#B5997E"/>
+            <text x="525" y="313" text-anchor="middle" font-family="Inter" font-weight="700" font-size="9.5" fill="#FFF">Piaget</text>
+            <text x="525" y="325" text-anchor="middle" font-family="Inter" font-size="8.5" fill="#FFF">1956</text>
+          </g>
+
+          <g class="graph-node" onclick="showNodeInfo('dosen')">
+            <circle cx="220" cy="265" r="25" fill="#7E644C"/>
+            <text x="220" y="263" text-anchor="middle" font-family="Inter" font-weight="700" font-size="9.5" fill="#FFF">Dosen</text>
+            <text x="220" y="275" text-anchor="middle" font-family="Inter" font-size="8.5" fill="#EFE6DA">2016</text>
+          </g>
+
+          <g class="graph-node" onclick="showNodeInfo('appleton')">
+            <circle cx="110" cy="315" r="23" fill="#B5997E"/>
+            <text x="110" y="313" text-anchor="middle" font-family="Inter" font-weight="700" font-size="9" fill="#FFF">Appleton</text>
+            <text x="110" y="325" text-anchor="middle" font-family="Inter" font-size="8.5" fill="#FFF">1975</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="node-detail-panel" id="nodePanel">
+        <div>
+          <span class="badge-type en" id="nodeCluster">حلقه اول: نزدیک‌ترین گره به هسته</span>
+          <h3 id="nodeTitle" style="margin-top:10px;">Wenger et al. (2023, 2024)</h3>
+          <p id="nodeDesc">
+            ساختن مخفیگاه را به‌مثابه «شغل دوران کودکی» و کنشی مکان‌ساز تحلیل می‌کند که پیوند مستقیمی میان عاملیت کودک، خودمختاری و خلق پناهگاه برقرار می‌سازد. فاصله مفهومی بسیار نزدیک به هسته پژوهش دارد اما فاقد تحلیل توپولوژیک و پدیدارشناسی بدنمند در فضای مدرسه است.
+          </p>
+        </div>
+        <div class="info-box" style="margin:0;">
+          <h4>تحلیل فاصله و پیوند شبکه</h4>
+          <p id="nodeGap" style="margin:0; font-size:13px;">
+            حلقه مرکزی: بیشترین هم‌پوشانی با موضوع پناهگاه کودک؛ حلقه بیرونی: مبانی کلاسیک فلسفی و شناختی که از طریق مقالات پل‌زننده به هم متصل می‌شوند.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div id="diag-m" class="research-diagram-card">
+      <div class="diagram-title">
+        <span>دیاگرام م: شبکه موضوع، روندها و اثرگذاری هر روند بر پژوهش</span>
+        <span class="badge-type en">Diagram M • Topic & Trend Network</span>
+      </div>
+      <div class="diagram-img-wrap" onclick="openLightbox('assets/images/diag-M-topic-network.jpg', 'دیاگرام م: شبکه موضوع، روندها و اثرگذاری هر روند بر پژوهش')">
+        <img src="assets/images/diag-M-topic-network.jpg" alt="شبکه گره‌ها و روندهای پیرامون موضوع مرکزی عاملیت بدنمند کودکان ۷ تا ۱۲ ساله" loading="lazy" onerror="handleImgError(this, 'diag-M-topic-network.jpg')">
+        <span class="zoom-hint">🔍 برای بزرگ‌نمایی کلیک کنید</span>
+      </div>
+      <p class="diagram-desc">
+        در این شبکه، موضوع مرکزی پژوهش با گره‌های بدنمندی و مرلوپونتی، توپولوژی فضا، عاملیت فضایی کودک، ادراک فضایی کودک و پیاژه، تجربه پناهگاه و بیوفیلی و ادراک فضایی کودک پیوند خورده است و نوع ارتباط هر روند (چارچوب نظری، بستر فضایی، روش‌شناسی پدیدارشناختی و تحلیل رفتار محیطی) روی یال‌ها مشخص شده است.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 9: HISTORICAL TREND & INNOVATION -->
+  <section id="sec-trends" class="research-section">
+    <div class="section-header">
+      <div>
+        <span class="sec-num">بخش نهم</span>
+        <h2>روند تاریخی پژوهش‌ها (۱۹۵۶ تا ۲۰۲۶) و سنجش نوآوری موضوع</h2>
+      </div>
+      <span class="section-sub">تحلیل سیر رشد مطالعات بین‌المللی و ماتریس شکاف چهارگانه برای اثبات اصالت و نوآوری</span>
+    </div>
+
+    <p>
+      بررسی روند انتشارات علمی در بازه ۱۹۵۶ تا ۲۰۲۶ نشان می‌دهد که مطالعات مرتبط در سه موج متوالی رشد کرده‌اند: <strong>موج اول (۱۹۵۶–۱۹۹۹)</strong> با تمرکز بر مبانی شناختی و بوم‌شناختی کلاسیک <span class="cite">(Piaget & Inhelder, 1956; Appleton, 1975; Gibson, 1979; Heft, 1988)</span>؛ <strong>موج دوم (۲۰۰۰–۲۰۱۸)</strong> با ظهور روش‌های کودک‌محور، مفهوم قابلیت‌های بالفعل‌شده و مکان‌های مخفی کودکان <span class="cite">(Clark & Moss, 2001; Kyttä, 2004; Moore, 2014; Green, 2018)</span>؛ و <strong>موج سوم (۲۰۱۹–۲۰۲۶)</strong> با جهش چشمگیر در رویکردهای انکتیو، عاملیت بدنمند و بازخوانی فضاهای میانی مدارس <span class="cite">(Segundo-Ortin, 2020; Aminpour et al., 2020; Wenger et al., 2024; Mohammadi & Koutamanis, 2025; Yousif et al., 2025)</span>.
+    </p>
+    <p>
+      با وجود این رشد چشمگیر، <strong>ماتریس شکاف پژوهشی</strong> نشان می‌دهد که پژوهش‌های پیشین حداکثر دو یا سه ضلع این مسئله را (مثلاً قابلیت × عاملیت یا بدنمندی × قابلیت) بررسی کرده‌اند؛ اما تلاقی هم‌زمان هر چهار ضلع <strong>«پدیدارشناسی بدنمند (A) × عاملیت کودک (C) × روابط توپولوژیک فضا (D) × تجربه پناهگاه در محیط آموزشی ۷ تا ۱۲ سال (E)»</strong> تاکنون به‌صورت یکپارچه صورت‌بندی نشده و وجه تمایز و نوآوری اصلی این پژوهش را رقم می‌زند.
+    </p>
+
+    <div class="diagram-wrapper">
+      <div class="diagram-title">
+        <span>دیاگرام ۹-۱: نمودار رشد تاریخی مطالعات و ماتریس تلاقی شکاف چهارگانه (نوآوری پژوهش)</span>
+        <span class="badge-type en">Trend & Innovation Gap Matrix</span>
+      </div>
+      <svg viewBox="0 0 960 290" xmlns="http://www.w3.org/2000/svg">
+        <!-- Left Chart: Historical Growth Bars -->
+        <rect x="495" y="15" width="445" height="255" rx="14" fill="#FFFDF9" stroke="#B5997E"/>
+        <text x="717" y="42" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="13" fill="#7E644C">روند تراکم پژوهش‌های مرتبط در بانک منابع (۱۹۵۶ تا ۲۰۲۶)</text>
+
+        <!-- Axes -->
+        <line x1="535" y1="225" x2="915" y2="225" stroke="#62584F" stroke-width="1.5"/>
+        <line x1="535" y1="65" x2="535" y2="225" stroke="#62584F" stroke-width="1.5"/>
+
+        <!-- Bars -->
+        <rect x="555" y="195" width="48" height="30" rx="4" fill="#DFD1C0"/>
+        <text x="579" y="188" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#62584F">6</text>
+        <text x="579" y="243" text-anchor="middle" font-family="Inter" font-size="10" fill="#62584F">1956-89</text>
+
+        <rect x="625" y="180" width="48" height="45" rx="4" fill="#C7B29B"/>
+        <text x="649" y="173" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#62584F">9</text>
+        <text x="649" y="243" text-anchor="middle" font-family="Inter" font-size="10" fill="#62584F">1990-05</text>
+
+        <rect x="695" y="145" width="48" height="80" rx="4" fill="#9AB3A2"/>
+        <text x="719" y="138" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#2F4B3B">18</text>
+        <text x="719" y="243" text-anchor="middle" font-family="Inter" font-size="10" fill="#62584F">2006-15</text>
+
+        <rect x="765" y="115" width="48" height="110" rx="4" fill="#7FA08B"/>
+        <text x="789" y="108" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#2F4B3B">25</text>
+        <text x="789" y="243" text-anchor="middle" font-family="Inter" font-size="10" fill="#62584F">2016-20</text>
+
+        <rect x="835" y="80" width="52" height="145" rx="4" fill="#4A6D58"/>
+        <text x="861" y="73" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#2F4B3B">31+</text>
+        <text x="861" y="243" text-anchor="middle" font-family="Inter" font-size="10" fill="#62584F">2021-26</text>
+
+        <!-- Right Panel: Innovation Gap Matrix -->
+        <rect x="20" y="15" width="455" height="255" rx="14" fill="#FFFDF9" stroke="#4A6D58"/>
+        <text x="247" y="42" text-anchor="middle" font-family="Vazirmatn" font-weight="700" font-size="13" fill="#2F4B3B">ماتریس تلاقی حوزه‌ها و جایگاه نوآوری پژوهش</text>
+
+        <rect x="40" y="60" width="415" height="32" rx="6" fill="#DCE6DE"/>
+        <text x="247" y="80" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">تلاقی B × C (قابلیت × عاملیت): اشباع نسبی (Kyttä, 2004; Segundo-Ortin, 2020)</text>
+
+        <rect x="40" y="100" width="415" height="32" rx="6" fill="#DCE6DE"/>
+        <text x="247" y="120" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#2A2521">تلاقی A × B (بدنمندی × قابلیت): پوشش نظری (Jelić et al., 2016; Baggs, 2018)</text>
+
+        <rect x="40" y="140" width="415" height="32" rx="6" fill="#EFE6DA"/>
+        <text x="247" y="160" text-anchor="middle" font-family="Vazirmatn" font-size="11.5" fill="#7E644C">تلاقی E × D (پناهگاه × پیکربندی): کم‌کار و عمدتاً بزرگسال‌محور (Dosen, 2016)</text>
+
+        <rect x="40" y="182" width="415" height="70" rx="10" fill="#4A6D58"/>
+        <text x="247" y="207" text-anchor="middle" font-family="Vazirmatn" font-weight="800" font-size="12.5" fill="#FFFFFF">تلاقی چهارگانه A × C × D × E (هسته نوآوری پژوهش حاضر)</text>
+        <text x="247" y="227" text-anchor="middle" font-family="Vazirmatn" font-size="11" fill="#DCE6DE">پدیدارشناسی بدنمند + عاملیت کودک + توپولوژی فضا + پناهگاه در مدرسه</text>
+        <text x="247" y="244" text-anchor="middle" font-family="Vazirmatn" font-size="10.5" fill="#F6E6D2">نخستین صورت‌بندی یکپارچه برای گروه سنی ۷ تا ۱۲ سال</text>
+      </svg>
+    </div>
+
+    <div id="diag-n" class="research-diagram-card">
+      <div class="diagram-title">
+        <span>دیاگرام ن: نوآوری و سهم پژوهش در معماری کودک‌محور</span>
+        <span class="badge-type en">Diagram N • Innovation & Contribution</span>
+      </div>
+      <div class="diagram-img-wrap" onclick="openLightbox('assets/images/diag-N-innovation.jpg', 'دیاگرام ن: نوآوری و سهم پژوهش در معماری کودک‌محور')">
+        <img src="assets/images/diag-N-innovation.jpg" alt="چهار نوآوری و سهم پژوهش در معماری کودک‌محور" loading="lazy" onerror="handleImgError(this, 'diag-N-innovation.jpg')">
+        <span class="zoom-hint">🔍 برای بزرگ‌نمایی کلیک کنید</span>
+      </div>
+      <p class="diagram-desc">
+        این دیاگرام چهار سهم اصلی پژوهش را نشان می‌دهد: بازتعریف پناهگاه از ویژگی کالبدی ثابت به رابطه بدنمند و موقعیتی، تبیین بازسازمان‌دهی توپولوژیک از مسیر ادراک و کنش کودک، پرکردن شکاف میان شناخت فضایی، عاملیت و پناهگاه در فضاهای آموزشی ۷ تا ۱۲ سال و ترکیب روش کیفی پدیدارشناسانه با فاز کمی مکمل.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 10: 34 AI APPLICATIONS TABLE -->
+  <section id="sec-ai-tools" class="research-section">
+    <div class="section-header">
+      <div>
+        <span class="sec-num">بخش دهم</span>
+        <h2>مستندسازی ۳۴ کاربرد هدفمند ابزارهای هوش مصنوعی در فرآیند پژوهش</h2>
+      </div>
+      <span class="section-sub">شفافیت روش‌شناختی و اخلاقی در به‌کارگیری مدل‌های زبانی و ابزارهای جست‌وجوی هوشمند (بدون جایگزینی قضاوت پژوهشگر)</span>
+    </div>
+
+    <p>
+      در راستای رعایت اصول شفافیت علمی و اخلاق پژوهش، تمامی مراحلی که در آن از ابزارهای هوش مصنوعی مولد و دستیارهای پژوهشی برای جست‌وجوی اولیه، دسته‌بندی منابع، ترجمه مفهومی، نقد پارادایمی، کدگذاری آزمایشی و مصورسازی استفاده شده است، در جدول ۳۴ ردیفی زیر به‌تفکیک مرحله، ابزار و سازوکار راستی‌آزمایی انسانی مستند شده‌اند.
+    </p>
+
+    <div class="table-controls">
+      <input type="text" id="aiSearch" class="search-input" placeholder="جست‌وجو در ۳۴ کاربرد هوش مصنوعی (مرحله، ابزار یا خروجی)...">
+    </div>
+
+    <div class="table-scroll" style="max-height: 520px;">
+      <table>
+        <thead>
+          <tr>
+            <th>ردیف</th>
+            <th>مرحله پژوهش</th>
+            <th>موضوع کاربرد هوش مصنوعی</th>
+            <th>ابزار / مدل مورد استفاده</th>
+            <th>نحوه راستی‌آزمایی و کنترل انسانی</th>
+          </tr>
+        </thead>
+        <tbody id="aiTableBody">
+          <!-- Populated dynamically with all 34 entries -->
+        </tbody>
+      </table>
+    </div>
+
+    <div id="diag-o" class="research-diagram-card">
+      <div class="diagram-title">
+        <span>دیاگرام س: گردش کار استفاده از ابزارهای هوش مصنوعی و مدیریت منابع در رساله</span>
+        <span class="badge-type en">Diagram O • AI Tools Workflow</span>
+      </div>
+      <div class="diagram-img-wrap" onclick="openLightbox('assets/images/diag-O-ai-workflow.png', 'دیاگرام س: گردش کار استفاده از ابزارهای هوش مصنوعی و مدیریت منابع در رساله')">
+        <img src="assets/images/diag-O-ai-workflow.png" alt="گردش کار مراحل پژوهش و ابزارهای هوش مصنوعی و مدیریت منابع مورد استفاده در هر مرحله" loading="lazy" onerror="handleImgError(this, 'diag-O-ai-workflow.png')">
+        <span class="zoom-hint">🔍 برای بزرگ‌نمایی کلیک کنید</span>
+      </div>
+      <p class="diagram-desc">
+        این دیاگرام مراحل پژوهش را از دغدغه‌های اولیه و جست‌وجوی ادبیات تا ارزیابی اثربخشی نشان می‌دهد و ابزارهای مورد استفاده در هر مرحله (مانند ResearchRabbit، Litmaps، Elicit، ChatGPT، Gemini، Claude، Scite و NotebookLM) و ابزارهای مدیریت منابع و ترسیم (Zotero و Diagrams.net) را کنار آن‌ها مشخص می‌کند.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION: FIGURES & DIAGRAMS INDEX -->
+  <section id="sec-visual-index" class="research-section">
+    <div class="section-header">
+      <div>
+        <span class="sec-num">فهرست بصری</span>
+        <h2>فهرست شکل‌ها و دیاگرام‌های افزوده‌شده</h2>
+      </div>
+      <span class="section-sub">دسترسی سریع به تصاویر مفهومی (شکل‌های ۵ تا ۱۱) و دیاگرام‌های پژوهشی (الف تا ه)</span>
+    </div>
+    <div class="figure-index-grid">
+      <div class="figure-index-box">
+        <h4>تصاویر مفهومی (شکل‌های ۵ تا ۱۱)</h4>
+        <ul class="figure-index-list">
+          <li><a href="#fig-5">شکل ۵. پناهگاه ساخته‌شده با دست کودک (بخش اول)</a></li>
+          <li><a href="#fig-6">شکل ۶. ادراک بدنمند و «می‌توانم» حرکتی (بخش دوم)</a></li>
+          <li><a href="#fig-7">شکل ۷. بازسازمان‌دهی مرز با پارتیشن‌ها (بخش دوم)</a></li>
+          <li><a href="#fig-8">شکل ۸. تعادل دیدن بدون دیده‌شدن (بخش سوم)</a></li>
+          <li><a href="#fig-9">شکل ۹. پناهگاه از پیش طراحی‌شده توسط بزرگسال (بخش چهارم)</a></li>
+          <li><a href="#fig-10">شکل ۱۰. ورود، مکث و ترک در آستانه دو دریچه‌ای (بخش پنجم)</a></li>
+          <li><a href="#fig-11">شکل ۱۱. چشم‌انداز–پناهگاه رو به حیاط (بخش ششم)</a></li>
+        </ul>
+      </div>
+      <div class="figure-index-box">
+        <h4>دیاگرام‌های پژوهشی (دیاگرام الف تا ه)</h4>
+        <ul class="figure-index-list">
+          <li><a href="#diag-a">دیاگرام الف: نمودار قیفی تبیین مسئله و هدف پژوهش (بخش سوم)</a></li>
+          <li><a href="#diag-b">دیاگرام ب: پناهگاه، بدنمندی و توپولوژی (بخش دوم)</a></li>
+          <li><a href="#diag-c">دیاگرام ج: نمودار علت و معلولی تجربه پناهگاه کودک (بخش سوم)</a></li>
+          <li><a href="#diag-d">دیاگرام د: نقشه تحول و تحقق چارچوب پژوهش (بخش هفتم)</a></li>
+          <li><a href="#final-conceptual-framework">دیاگرام ه: چارچوب مفهومی نهایی پژوهش (بخش هفتم)</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 11: REFERENCES -->
+  <section id="sec-references" class="research-section">
+    <div class="section-header">
+      <div>
+        <span class="sec-num">بخش یازدهم</span>
+        <h2>فهرست منابع برگزیده (APA 7th)</h2>
+      </div>
+      <span class="section-sub">منابع فارسی و لاتین استنادشده در متن پژوهش</span>
+    </div>
+
+    <ul class="ref-list">
+      <li class="fa-ref">بهروز، سیدمحمد، و ضرغامی، سیداسماعیل (۱۴۰۰). مطالعه فراهم‌سازی‌های یادگیری کودکان در محیط‌های شهری و روستایی، شهرستان‌های مشهد و شیروان. <em>فناوری آموزش</em>، ۱۵(۴)، ۸۰۱–۸۱۴.</li>
+      <li class="fa-ref">پیاژه، ژان، و اینهلدر، باربل (۱۳۶۹). <em>روان‌شناسی کودک</em> (ترجمه زینت توفیق). تهران: نشر نی.</li>
+      <li class="fa-ref">کریمی ترشیزی، احسان، و یعقوبی بجمعه، هدیه (۱۳۹۷). گذار از فضای اگزیستانسیال به فضای محض هندسی و وجاهت پدیدارشناختی آن. <em>فصلنامه حکمت و فلسفه</em>، ۱۴(۱)، ۶۱–۸۴.</li>
+      <li class="fa-ref">محمدی، جمال، و اداک، صائب (۱۳۹۵). تأملی در دیالکتیک امر اجتماعی و امر فضایی در پرتو آرای هانری لوفور. <em>مطالعات جامعه‌شناختی</em>، ۲۲(۱).</li>
+      <li class="fa-ref">مردوخی، سلمان، و همکاران (۱۴۰۳). ادراک معماری خانه پیر شالیار بر اساس رهیافت پدیدارشناختی موریس مرلوپونتی. <em>باغ نظر</em>، ۲۱(۱۳۰)، ۱۹–۳۴.</li>
+      <li class="fa-ref">نوربرگ-شولتز، کریستین (۱۳۸۹). <em>روح مکان: به سوی پدیدارشناسی معماری</em> (ترجمه محمدرضا شیرازی). تهران: رخداد نو.</li>
+      <li>Aminpour, F., Bishop, K., & Corkery, L. (2020). The hidden value of in-between spaces for children’s self-directed play within outdoor school environments. <em>Landscape and Urban Planning</em>, 194, 103683. https://doi.org/10.1016/j.landurbplan.2019.103683</li>
+      <li>Appleton, J. (1975). <em>The experience of landscape</em>. London: Wiley.</li>
+      <li>Baggs, E., & Chemero, A. (2018). Radical embodiment in two directions. <em>Synthese</em>. https://doi.org/10.1007/s11229-018-02020-9</li>
+      <li>Colwell, M. J., Gaines, K. S., Pearson, M., Corson, K., Wright, H., & Logan, B. J. (2016). Space, place, and privacy: Preschool children's secret hiding places. <em>Family and Consumer Sciences Research Journal</em>, 44(4). https://doi.org/10.1111/fcsr.12169</li>
+      <li>Dosen, A. S., & Ostwald, M. J. (2016). Evidence for prospect-refuge theory: A meta-analysis of the findings of environmental preference research. <em>City, Territory and Architecture</em>, 3(4), 1–14. https://doi.org/10.1186/s40410-016-0033-1</li>
+      <li>Gallagher, S. (2000). Philosophical conceptions of the self: Implications for cognitive science. <em>Trends in Cognitive Sciences</em>, 4(1), 14–21.</li>
+      <li>Gallagher, S. (2005). <em>How the body shapes the mind</em>. Oxford University Press.</li>
+      <li>Gibson, J. J. (1979). <em>The ecological approach to visual perception</em>. Boston: Houghton Mifflin.</li>
+      <li>Green, C. J. (2018). Young children's spatial autonomy in their home environment and a forest setting. <em>Journal of Pedagogy</em>, 9(1), 65–85.</li>
+      <li>Hammarsten, M. (2025). A review of walk-and-talk conversations with children as a research method. <em>Journal of Adventure Education and Outdoor Learning</em>, 25(4), 1031–1047.</li>
+      <li>Heft, H. (1988). Affordances of children’s environments: A functional approach to environmental description. <em>Children’s Environments Quarterly</em>, 5(3), 29–37.</li>
+      <li>Hillier, B. (1996). <em>Space is the machine: A configurational theory of architecture</em>. Cambridge University Press.</li>
+      <li>Iurchyshyn, O. (2025). Children’s participation as an architectural component of post-war reconstruction in Ukraine. <em>Architectural Studies</em>, 11(4), 33–42.</li>
+      <li>Jelić, A., Tieri, G., De Matteis, F., Babiloni, F., & Vecchiato, G. (2016). The enactive approach to architectural experience: A neurophysiological perspective on embodiment, motivation, and affordances. <em>Frontiers in Psychology</em>, 7, 481.</li>
+      <li>Kyttä, M. (2004). The extent of children’s independent mobility and the number of actualized affordances as criteria for child-friendly environments. <em>Journal of Environmental Psychology</em>, 24(2), 179–198.</li>
+      <li>Martin, J., Jelić, A., & Tvedebrink, T. D. O. (2023). Children’s opportunities for play in the built environment: A scoping review. <em>Children’s Geographies</em>, 21(6), 1154–1170.</li>
+      <li>McFadden, A., Varcoe, C., & Brown, H. (2023). Examining child-led tours and child standpoint theory as a methodological approach. <em>International Journal of Qualitative Methods</em>, 22, 1–15.</li>
+      <li>Merleau-Ponty, M. (2012). <em>Phenomenology of perception</em> (D. A. Landes, Trans.). London: Routledge. (Original work published 1945)</li>
+      <li>Mohammadi, M., & Koutamanis, A. (2025). Affordance-based design evaluation: Bridging architectural intention and adaptive user behavior. <em>Design Studies</em>, 101, 101361.</li>
+      <li>Moore, D. (2014). 'The teacher doesn't know what it is, but she knows where we are': Young children's secret places in early childhood outdoor environments. <em>International Journal of Play</em>, 3(2).</li>
+      <li>Odling-Smee, F. J., Laland, K. N., & Feldman, M. W. (2003). <em>Niche construction: The neglected process in evolution</em>. Princeton University Press.</li>
+      <li>Pairman, A. (2021). <em>Living in this space: Case studies of children's lived experiences in four spatially diverse early childhood centres</em> (Doctoral dissertation). Victoria University of Wellington.</li>
+      <li>Piaget, J., & Inhelder, B. (1956). <em>The child’s conception of space</em>. London: Routledge & Kegan Paul.</li>
+      <li>Seamon, D. (2024). Lifeworld, place, and phenomenology: Holistic and dialectical perspectives. <em>Journal of Philosophical Investigations</em>, 18(48), 31–52.</li>
+      <li>Segundo-Ortin, M. (2020). Agency from a radical embodied standpoint: An ecological-enactive proposal. <em>Frontiers in Psychology</em>, 11, 1319.</li>
+      <li>Sevinçli, N., & Şahin, B. E. (2024). Rethinking the designs of private spaces in kindergartens through the views of children. <em>Childhood</em>, 31(2), 152–175.</li>
+      <li>Wenger, I., Kantartzis, S., Lynch, H., Schulze, C., & Jackson, J. (2024). Making secret hiding places: An occupation of childhood. <em>Journal of Occupational Science</em>, 31(1), 118–131.</li>
+      <li>Withagen, R., de Poel, H. J., Araújo, D., & Pepping, G.-J. (2012). Affordances can invite behavior: Reconsidering the relationship between affordances and agency. <em>New Ideas in Psychology</em>, 30, 250–258.</li>
+      <li>Yousif, S. R., Goldstein, M. H., & Brannon, E. M. (2025). Children’s understanding of topological relations. <em>Open Mind</em>, 9, 401–417.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  مستندسازی علمی و ارائه تعاملی پژوهش: عاملیت بدنمند کودک و سازمان فضایی محیط‌های آموزشی
+</footer>
+
+<script>
+  const literatureData = [
+    // Core & Foreign Articles
+    { type: 'en', label: 'مقاله خارجی', author: 'Mohammadi & Koutamanis (2025)', title: 'Affordance-based design evaluation: Bridging architectural intention and adaptive user behavior (Design Studies)', method: 'نظری–تحلیلی و چارچوب ارزیابی', finding: 'چارچوب ارزیابی مبتنی بر افوردانس با راستی‌آزمایی و اعتبارسنجی دوگانه برای هم‌راستایی قصد طراحی و رفتار کاربر.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Merleau-Ponty (2012 / 1945)', title: 'Phenomenology of Perception', method: 'فلسفه پدیدارشناسی اگزیستانسیال', finding: 'بدن زیسته به‌مثابه سوژه ادراک و فضا به‌عنوان میدان امکان‌های عمل و قصدآمیزی حرکتی.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Gibson (1977, 1979)', title: 'The Ecological Approach to Visual Perception', method: 'روان‌شناسی بوم‌شناختی', finding: 'وضع مفهوم افوردانس به‌مثابه امکان کنش رابطه‌ای میان ویژگی‌های محیط و توانایی‌های موجود زنده.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Piaget & Inhelder (1956)', title: 'The Child’s Conception of Space', method: 'تجربی–بالینی', finding: 'روابط توپولوژیک (مجاورت، جدایی، ترتیب، دربرگیری و پیوستگی) نخستین سازه‌های شناخت فضایی کودک‌اند.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Wenger et al. (2023, 2024)', title: 'Making secret hiding places: An occupation of childhood (Journal of Occupational Science)', method: 'کیفی و فراترکیب', finding: 'پنهان‌گاه‌سازی کنشی معنادار در دوران کودکی است که با خودمختاری، کنترل و شکل‌گیری دلبستگی مکانی پیوند دارد.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Segundo-Ortin (2020)', title: 'Agency from a radical embodied standpoint: An ecological-enactive proposal (Frontiers in Psychology)', method: 'نظری–شناختی', finding: 'تبیین عاملیت بدنمند از پیوند طرح‌واره‌های حسی–حرکتی و اطلاعات ادراکی محیط.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Kyttä (2002, 2004)', title: 'The extent of children’s independent mobility and actualized affordances (J. Environ. Psychol.)', method: 'تجربی–میدانی و مدل‌سازی', finding: 'تفکیک قابلیت بالقوه از قابلیت بالفعل‌شده و تعریف معیارهای محیط کودک‌دوست (مدل بولربی).' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Dosen & Ostwald (2016)', title: 'Evidence for prospect-refuge theory: A meta-analysis (City, Territory and Architecture)', method: 'فراتحلیل ۳۴ مطالعه', finding: 'ناهمسانی شواهد کمّی نظریه چشم‌انداز–پناهگاه و ضرورت بازتعریف پناهگاه در سطح تجربه و نمونه کودک.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Aminpour, Bishop & Corkery (2020)', title: 'The hidden value of in-between spaces for children’s self-directed play (Landscape & Urban Planning)', method: 'مطالعه مشارکتی در مدرسه', finding: 'کودکان ۸ تا ۱۰ ساله فضاهای میانی و لبه‌های کم‌نظارت حیاط مدرسه را برای عقب‌نشینی و بازی خودگردان برمی‌گزینند.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Jelić et al. (2016)', title: 'The enactive approach to architectural experience (Frontiers in Psychology)', method: 'عصب‌فیزیولوژی و پدیدارشناسی', finding: 'تلفیق بدنمندی، طرح‌واره بدنی، انگیزش و قابلیت‌های محیطی در تجربه معماری.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Baggs & Chemero (2018)', title: 'Radical embodiment in two directions (Synthese)', method: 'فلسفی–تحلیلی', finding: 'اثبات هم‌سویی پدیدارشناسی مرلوپونتی و روان‌شناسی بوم‌شناختی گیبسون به‌عنوان دو روی مکمل.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Gallagher (2000, 2005)', title: 'Philosophical conceptions of the self / How the body shapes the mind', method: 'علوم شناختی و فلسفه ذهن', finding: 'تمایز میان حس عاملیت (آغازگری کنش) و حس مالکیت بدنی و نقش طرح‌واره بدنی.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Withagen et al. (2012)', title: 'Affordances can invite behavior: Reconsidering the relation between affordances and agency', method: 'نظری–مفهومی', finding: 'شخصیت فراخوانانه افوردانس‌ها و هدایت فعال رفتار در میدان میان موجود و محیط.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Green (2011, 2017, 2018)', title: 'Young children’s spatial autonomy in their home environment and a forest setting', method: 'پدیدارشناختی و تور کودک‌محور', finding: 'کسب خودمختاری فضایی و کنترل بر محیط از طریق بازی پنهان‌شدن و تصرف مکان‌های کوچک.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Colwell et al. (2016)', title: 'Space, place, and privacy: Preschool children’s secret hiding places', method: 'کیفی و آزمون عملی', finding: 'ساخت مشارکتی مخفیگاه با مواد انعطاف‌پذیر (پتو و مقوا) برای فراهم‌آوری پناه و حریم خصوصی.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Moore (2014a, 2014b)', title: 'Young children’s secret places in early childhood outdoor environments (Int. J. Play)', method: 'موردکاوی کیفی (رویکرد موزائیک)', finding: 'اهمیت مکان‌های مخفی ساخته‌شده توسط خود کودکان برای تجربه بهزیستی و آزادی از قواعد بزرگسالان.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Yousif, Goldstein & Brannon (2025)', title: 'Children’s understanding of topological relations (Open Mind)', method: 'تجربی–شناختی', finding: 'تشخیص شهودی روابط توپولوژیک توسط کودکان به‌مثابه اجزای بنیادین بازنمایی دیداری–فضایی.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Hillier (1996, 2007)', title: 'Space is the machine: A configurational theory of architecture', method: 'تحلیل پیکربندی (Space Syntax)', finding: 'تحلیل گراف‌های اتصال، عمق دسترسی و تعامل پیچیده پیکربندی فضا با کنش انسانی.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Peker & Büyükşahin (2026)', title: 'Space syntax analysis of the Konya Meram AKD Kids preschool building (Buildings)', method: 'سینتکس فضا و ایزوویست', finding: 'شاخص‌های ایزوویست و یکپارچگی به‌تنهایی الگوی استفاده کودکان از فضا را توضیح نمی‌دهند.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Sevinçli & Şahin (2024)', title: 'Rethinking the designs of private spaces in kindergartens through the views of children (Childhood)', method: 'کیفی کودک‌محور', finding: 'ترجیح کودکان به فضاهای خصوصی دارای راه خروج و امکان انتخاب شخصی برای خلوت.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Mårtensson et al. (2025)', title: 'Perceived space characteristics fostering friendship with place, peers, and nature (Frontiers in Psychol.)', method: 'پیاده‌روی گفت‌وگومحور', finding: 'استخراج «فضای مرزی» و «فضای سکونت مصنوعی» به‌عنوان ویژگی‌های کلیدی ادراک‌شده کودکان.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Zhang et al. (2024)', title: 'Learning utility of smart school learning space: The impact of spatial factors', method: 'ترجیح بیان‌شده دیداری', finding: 'تفاوت دانش‌آموزان ابتدایی و متوسطه در ترجیح میزان محصوریت و رابط بسته فضای یادگیری.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Pereira et al. (2023)', title: 'Playing at the Schoolyard: The Who’s, the What’s and the How Long’s of Loose Parts', method: 'شبه‌تجربی طولی (نرم‌افزار ELAN)', finding: 'توزیع قطعات آزاد در حیاط مدرسه مدت ماندگاری و تنوع تعاملات فضایی کودکان را دگرگون می‌کند.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Eichengreen et al. (2023)', title: 'The impact of loose-parts-play on schoolyard social participation of children', method: 'شبه‌تجربی با حسگر پوشیدنی', finding: 'سنجش عینی کنش‌های بدنی و مشارکت اجتماعی کودکان هنگام مداخله قطعات آزاد در مدرسه.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Hammarsten (2025) & McFadden et al. (2023)', title: 'Walk-and-talk conversations & Child-led tours as research methods', method: 'مرور روش‌شناختی و قوم‌نگاری', finding: 'تورهای هدایت‌شده توسط کودک و پیاده‌روی گفت‌وگومحور عدم تقارن قدرت بزرگسال–کودک را کاهش می‌دهند.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Hilton et al. (2025)', title: 'Stairs as multifunctional spaces: Cortical responses to environmental affordances', method: 'تجربی عصب‌شناختی (EEG)', finding: 'ادراک افوردانس فضاهایی چون راه‌پله از نظر عصبی با قصد کنشی کاربر در لحظه درهم‌تنیده است.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Lerstrup & Konijnendijk (2017)', title: 'Affordances of outdoor settings for children in preschool: Revisiting Heft’s taxonomy', method: 'مشاهده میدانی', finding: 'تعریف طبقه «فضاهای پناه‌دهنده» (Shielded places) به‌مثابه مقوله کلیدی فعالیت کودکان.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Mouri (2025) & Bahrami et al. (2025)', title: 'Children’s spatial agency in home design / Child-friendly paediatric environments', method: 'کارگاه مشارکتی و پیمایش', finding: 'گرایش کودکان به محدوده‌های زیر نگاه اما رها از قواعد تحمیلی و نیاز به کنترل فضایی.' },
+    { type: 'en', label: 'مقاله خارجی', author: 'Clark & Moss (2001, 2005)', title: 'Listening to young children: The Mosaic Approach', method: 'روش‌شناسی ترکیبی کودک‌محور', finding: 'تلفیق عکاسی، تور، نقشه‌سازی و گفت‌وگو برای شنیدن صدای کودکان به‌مثابه متخصصان زندگی خود.' },
+
+    // Persian Articles
+    { type: 'fa', label: 'مقاله فارسی', author: 'مردوخی و همکاران (۱۴۰۳)', title: 'ادراک معماری خانه پیر شالیار بر اساس رهیافت پدیدارشناسانه موریس مرلوپونتی (باغ نظر)', method: 'مطالعه موردی پدیدارشناختی', finding: 'الگوی عملیاتی‌سازی ادراک بدنمند و چندحسی مرلوپونتی در تحلیل فضای معماری.' },
+    { type: 'fa', label: 'مقاله فارسی', author: 'بهروز و ضرغامی (۱۴۰۰)', title: 'مطالعه فراهم‌سازی‌های یادگیری کودکان در محیط‌های شهری و روستایی (فناوری آموزش)', method: 'میدانی و طبقه‌بندی Heft-Kyttä', finding: 'کاربست طبقه‌بندی قابلیت‌های محیطی برای کودکان ۱۰ تا ۱۲ سال و شناسایی «سرپناه» به‌عنوان مقوله کلیدی.' },
+    { type: 'fa', label: 'مقاله فارسی', author: 'محمدی و اداک (۱۳۹۵)', title: 'تأملی در دیالکتیک امر اجتماعی و امر فضایی در پرتو آرای هانری لوفور (مطالعات جامعه‌شناختی)', method: 'تحلیلی–نظری', finding: 'تبیین عاملیت فضا به‌عنوان حامل روابط قدرت و بستری فعال در تولید کنش اجتماعی.' },
+    { type: 'fa', label: 'مقاله فارسی', author: 'کریمی ترشیزی و یعقوبی بجمعه (۱۳۹۷)', title: 'گذار از فضای اگزیستانسیال به فضای محض هندسی و وجاهت پدیدارشناختی آن (حکمت و فلسفه)', method: 'فلسفی–پدیدارشناختی', finding: 'نقد تقلیل فضای زیسته و معنادار به مختصات هندسی دکارتی.' },
+    { type: 'fa', label: 'مقاله فارسی', author: 'میرصفا، طالبی و کیان ارثی (۱۴۰۱)', title: 'چارچوب کیفی برنامه‌ریزی و طراحی عرصه‌های میانی مجتمع‌های مسکونی برای استقلال حرکتی کودکان', method: 'کیفی–میدانی', finding: 'پیوند میان ویژگی‌های عرصه‌های میانی و تحقق استقلال حرکتی کودکان در بستر ایران.' },
+    { type: 'fa', label: 'مقاله فارسی', author: 'نیک‌روش و قاسمی سیچانی (۱۳۹۴)', title: 'بازشناسی جایگاه روح مکان در طراحی فضای کودکان بر مبنای آرای نوربرگ-شولتز', method: 'توصیفی–تحلیلی', finding: 'تبیین تجربه زیسته و معنابخشی کودک به فضا از منظر پدیدارشناسی مکان.' },
+    { type: 'fa', label: 'مقاله فارسی', author: 'محمدی، محسن (صفه)', title: 'جستاری در کاربرد مفهوم «قابلیت» در طراحی و ارزیابی محیط ساخته‌شده', method: 'نظری–معماری', finding: 'تبیین بنیان‌های افوردانس، نیچ بوم‌شناختی و عاملیت در ارزیابی معماری.' },
+    { type: 'fa', label: 'مقاله فارسی', author: 'نشریه معماری و شهرسازی ایران (۹/۱۶)', title: 'سنجش کیفیت محیطی سیستم مکان–رفتار تعاملی در اندام‌های گذار محیط‌های یادگیری کودکان (مدارس ابتدایی تهران)', method: 'میدانی و رفتاری', finding: 'بررسی «اندام‌های گذار» و آستانه‌ها در مدارس ابتدایی به‌عنوان کانون تعامل کودک و فضا.' },
+    { type: 'fa', label: 'مقاله فارسی', author: 'مهرابیان، صفری و سهیلی (۱۴۰۰)', title: 'تحلیل ریخت‌شناسی مدرسه دارالفنون با استفاده از تکنیک چیدمان فضا (اندیشه معماری)', method: 'سینتکس فضا', finding: 'کاربست شاخص‌های پیکربندی فضایی (هم‌پیوندی و عمق) در تحلیل بناهای آموزشی.' },
+
+    // Books & Reports
+    { type: 'book', label: 'کتاب / گزارش', author: 'Sobel, D. (1993 / 2002)', title: 'Children’s Special Places: Exploring the Role of Forts, Dens, and Bush Houses in Middle Childhood', method: 'کتاب مرجع میدانی', finding: 'بررسی مکان‌های خصوصی و قلعه‌سازی کودکان ۵ تا ۱۲ سال و نقش آن در کنترل محیط و آزادی از قواعد بزرگسالان.' },
+    { type: 'book', label: 'کتاب / گزارش', author: 'Appleton, J. (1975)', title: 'The Experience of Landscape', method: 'کتاب نظری بنیادین', finding: 'وضع نظریه چشم‌انداز–پناهگاه (دیدن بدون دیده شدن) به‌عنوان ریشه زیستی ترجیحات محیطی.' },
+    { type: 'book', label: 'کتاب / گزارش', author: 'Teyssot, G. (2013)', title: 'A Topology of Everyday Constellations (MIT Press)', method: 'کتاب نظریه معماری', finding: 'مفهوم‌پردازی آستانه به‌مثابه مرز و پل و کاربرد توپولوژی در خوانش سکونت روزمره.' },
+    { type: 'book', label: 'کتاب / گزارش', author: 'Hale, J. (2017) & Seamon, D. (2023)', title: 'Merleau-Ponty for Architects / Phenomenological Perspectives on Place', method: 'کتاب‌های تخصصی معماری', finding: 'کاربست مفاهیم بدن زیسته، طرح‌واره بدنی و تجسد محیطی در طراحی فضا.' },
+    { type: 'book', label: 'کتاب / گزارش', author: 'Jelić, Martin, Holst Laursen et al. (2020)', title: 'Children, play, and the built environment: Co-creation and embodied cognitive science', method: 'گزارش مرور ۱۵۹ مقاله', finding: 'نقشه جامع ادبیات بدنمندی، کودک و محیط ساخته‌شده.' },
+    { type: 'book', label: 'کتاب / گزارش', author: 'Hertzberger, H. (2008)', title: 'Space and Learning', method: 'کتاب معماری آموزشی', finding: 'مفهوم فضای ناتمام و آستانه‌های دعوت‌کننده به کنش و خلاقیت دانش‌آموزان.' },
+
+    // Theses & Dissertations
+    { type: 'thesis', label: 'رساله / پایان‌نامه', author: 'Pairman, A. (2021)', title: 'Living in this space: Case studies of children’s lived experiences in four spatially diverse early childhood centres', method: 'رساله دکتری (ولینگتون)', finding: 'پیچیدگی فضایی محیط‌های آموزشی فرصت‌های عاملیت و تجربه زیسته کودکان را افزایش می‌دهد.' },
+    { type: 'thesis', label: 'رساله / پایان‌نامه', author: 'Abbasi, S. (2020)', title: 'Secret spaces for children in outdoor learning environments', method: 'رساله دکتری (تگزاس تک)', finding: 'بررسی ویژگی‌های فیزیکی مخفیگاه‌ها و نقش آن‌ها در رشد و خودتنظیمی کودکان.' },
+    { type: 'thesis', label: 'رساله / پایان‌نامه', author: 'Dosen, A. S. (2017)', title: 'Examining prospect-refuge theory in architecture: The impact of spatial dimensions on preference', method: 'رساله دکتری (نیوکاسل)', finding: 'آزمون تجربی ابعاد فضایی داخلی بر ادراک چشم‌انداز و پناهگاه.' },
+    { type: 'thesis', label: 'رساله / پایان‌نامه', author: 'Vakalopoulos, G. (2016)', title: 'De l’espace phénoménologique de la perception à la topologie du lien (Merleau-Ponty)', method: 'رساله دکتری فلسفه', finding: 'پیوند توپولوژی و فضای محصور–محصورکننده در پدیدارشناسی ادراک مرلوپونتی.' },
+    { type: 'thesis', label: 'رساله / پایان‌نامه', author: 'Nikolić, V. (2023)', title: 'Models for improvement of effects of elementary schools spatial configuration on pupils social behavior', method: 'رساله دکتری معماری', finding: 'تحلیل پیکربندی فضایی ۲۰ دبستان و افوردانس‌های اجتماعی رفتار دانش‌آموزان.' },
+    { type: 'thesis', label: 'رساله / پایان‌نامه', author: 'Krokström, I. (2020)', title: 'Pertinent matters: Exploring relational practices in designing learning spaces with children', method: 'پایان‌نامه ارشد (چالمرز)', finding: 'بررسی عاملیت، بدنمندی و فرآیندهای رابطه‌ای در طراحی فضاهای یادگیری با کودکان.' },
+    { type: 'thesis', label: 'رساله / پایان‌نامه', author: 'مردانی، زهرا (دانشگاه آزاد اسلامی)', title: 'تبیین مدل مفهومی خانه‌های احیاشده معاصر با رویکرد پدیدارشناختی ادراک فضایی مرلوپونتی', method: 'رساله دکتری معماری', finding: 'استخراج مؤلفه‌های ادراک فضایی مرلوپونتی در معماری ایران.' },
+    { type: 'thesis', label: 'رساله / پایان‌نامه', author: 'سخاوت‌دوست، نوشین (دانشگاه آزاد قزوین)', title: 'طراحی پردیس فرهنگ و هنر و معماری ایرانی با رویکرد پدیدارشناسی', method: 'پایان‌نامه کارشناسی ارشد', finding: 'الگوی کاربرد روش پدیدارشناسی در فرآیند طراحی معماری.' },
+    { type: 'thesis', label: 'رساله / پایان‌نامه', author: 'دانشگاه تهران (پایان‌نامه‌های معماری کودک)', title: 'طراحی مجتمع مسکونی با رویکرد ارتقاء عوامل رشد و پرورش کودکان / باغ کودک', method: 'پایان‌نامه کارشناسی ارشد', finding: 'بررسی ادراک فضا توسط کودک و فرصت‌ها و محدودیت‌های محیط کالبدی.' }
+  ];
+
+  const aiApplicationsData = [
+    { id: 1, stage: 'ایده‌پردازی و صورت‌بندی عنوان', task: 'پالایش واژگان کلیدی و ترکیب مفاهیم پدیدارشناسی بدنمند، عاملیت کودک و روابط توپولوژیک', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'تطبیق با واژگان تخصصی فلسفه معماری و روان‌شناسی بوم‌شناختی' },
+    { id: 2, stage: 'تدوین استراتژی جست‌وجو', task: 'ساخت رشته‌های جست‌وجوی بولی (Boolean Queries) برای Scopus و Web of Science', tool: 'دستیار جست‌وجوی هوشمند', verify: 'اجرای مستقیم کوئری‌ها در پایگاه‌های علمی و بررسی بازیابی مقالات' },
+    { id: 3, stage: 'کاوش مقالات هسته‌ای و پربازدید', task: 'شناسایی مقالات کلیدی بین‌رشته‌ای در حوزه افوردانس و پناهگاه کودک (۲۰۲۰–۲۰۲۶)', tool: 'Elicit / Consensus', verify: 'چک‌کردن DOI و مطالعه متن کامل مقالات اصلی (مانند Wenger 2024)' },
+    { id: 4, stage: 'نگاشت شبکه استنادی', task: 'رسم گراف هم‌استنادی و کشف مقالات پل‌زننده میان مرلوپونتی و گیبسون', tool: 'Litmaps / ResearchRabbit', verify: 'بررسی صحت ارجاعات متقابل در متن مقالاتی چون Baggs & Chemero (2018)' },
+    { id: 5, stage: 'غربالگری اولیه چکیده‌ها', task: 'دسته‌بندی ۸۹ منبع یافته‌شده بر اساس محورهای موضوعی (A تا G) و بازه سنی', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'بازبینی دستی چکیده و روش‌شناسی تک‌تک مقالات جدول' },
+    { id: 6, stage: 'استخراج الگوهای مقاله‌های پایه', task: 'تحلیل و جدول‌بندی ۸ الگوی تکرارشونده در چارچوب ارزیابی مبتنی بر افوردانس', tool: 'تحلیل‌گر متون علمی AI', verify: 'تطبیق دقیق نقل‌قول‌ها و شماره صفحات با متن اصلی مقاله ۲۰۲۵' },
+    { id: 7, stage: 'تطبیق نظریه‌ها با عاملیت فضا', task: 'ساخت ماتریس ۱۵ نظریه بنیادین (گیبسون، جیمز، باراد، هنسل، راپاپورت، ویتاگن و...)', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'کنترل رفرنس‌های درون‌متنی و جلوگیری از خلط مفاهیم فلسفی' },
+    { id: 8, stage: 'تدقیق تعاریف مفهومی', task: 'تدوین جدول ۱۴ مفهوم کلیدی (نیچ، ساخت نیچ، موقعیت، درون‌کنشگری، چشم‌انداز افوردانس)', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'بازبینی واژگان معادل فارسی در ادبیات معماری و علوم شناختی' },
+    { id: 9, stage: 'دسته‌بندی ۷ جریان پیشینه', task: 'ساختاربندی تاریخی ادبیات افوردانس و عاملیت از بنیان بوم‌شناختی تا شواهد EEG و VR', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'بررسی توالی زمانی و دقت علمی یافته‌های آزمایشگاهی (Warren 1984; Hilton 2025)' },
+    { id: 10, stage: 'ساختاردهی قیف بیان مسئله', task: 'تنظیم استخوان‌بندی چهاربخشی (وضع موجود، وضع مطلوب، متغیربندی و صورت‌بندی مسئله)', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'بازنویسی انتقادی و حذف ادعاهای قطعی فاقد پشتوانه تجربی' },
+    { id: 11, stage: 'نقد فراتحلیلی نظریه پناهگاه', task: 'استخراج آمار آزمون‌های پناه در فراتحلیل Dosen & Ostwald (2016) برای پرهیز از تعمیم شتاب‌زده', tool: 'NotebookLM / تحلیلگر PDF', verify: 'تطبیق ارقام (۸ تأیید، ۱۴ خنثی، ۵ مخالف از ۲۷ آزمون) با متن مقاله' },
+    { id: 12, stage: 'تفکیک معانی سه‌گانه عاملیت', task: 'جداکردن عاملیت بدنمند (Segundo-Ortin) از عاملیت اجتماعی و حس مالکیت (Gallagher)', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'بررسی استنادهای عصب‌شناختی و فلسفی در متون مرجع' },
+    { id: 13, stage: 'تدقیق کاربرد مفهوم توپولوژی', task: 'تفکیک توپولوژی تحلیلی معماری از توپولوژی ریاضی و نقد تقدم مطلق مراحل پیاژه', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'استناد متوازن به یافته‌های Lee & Spelke (2008) و Yousif et al. (2025)' },
+    { id: 14, stage: 'تدوین پرسش‌ها و اهداف هم‌راستا', task: 'نگاشت تناظر یک‌به‌یک میان پرسش اصلی، ۳ پرسش فرعی و ۳ هدف عملیاتی', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'کنترل هم‌خوانی افعال پژوهشی با پارادایم تفسیری–پدیدارشناختی' },
+    { id: 15, stage: 'صورت‌بندی اهمیت و ضرورت', task: 'تفکیک ضرورت‌های نظری، شناختی، روش‌شناختی و کاربردی در طراحی مدارس دبستان', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'انطباق با محدودیت‌های بستر مدارس ابتدایی ایران' },
+    { id: 16, stage: 'تحلیل پارادایمی منابع ۱۳گانه', task: 'طبقه‌بندی منابع بیان مسئله در سه خوشه پساپوزیتیویسم، تفسیری–پدیدارشناختی و مشارکتی', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'بازبینی محورهای هستی‌شناسی، معرفت‌شناسی و روش‌شناسی هر منبع' },
+    { id: 17, stage: 'تدوین مؤلفه‌های پنج‌گانه پارادایم', task: 'صورت‌بندی آنتیولوژی، اپیستمولوژی، متدولوژی، آکسیولوژی و بلاغه پژوهش', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'تطبیق با چارچوب Guba & Lincoln (1994) و Creswell (2009)' },
+    { id: 18, stage: 'عملیاتی‌سازی متغیرها و شاخص‌ها', task: 'تبدیل مفاهیم انتزاعی به شاخص‌های رفتاری قابل مشاهده (ایجاد مرز، تغییر محدوده، تنظیم ورود/خروج)', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'بررسی قابلیت مشاهده میدانی شاخص‌ها در محیط بازی مدرسه' },
+    { id: 19, stage: 'طراحی ابزارهای سنجش کیفی', task: 'تدوین راهنمای مشاهده مشارکتی، تور هدایت‌شده توسط کودک و پیاده‌روی گفت‌وگومحور', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'انطباق با ملاحظات اخلاقی پژوهش با کودکان ۷ تا ۱۲ سال' },
+    { id: 20, stage: 'طراحی بسته مکمل کمّی (ترکیبی)', task: 'پیشنهاد رفتارنگاری، سینتکس فضا/ایزوویست و پرسشنامه چهرک‌دار بدون نقض پارادایم تفسیری', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'تأکید بر نقش مکمل فاز کمّی در کنار تبیین معنای کیفی' },
+    { id: 21, stage: 'تحلیل مقالات تجربی و شبه‌تجربی', task: 'واکاوی متدولوژی مقالات قطعات آزاد (Pereira 2023; Eichengreen 2023) برای الگوبرداری طراحی مداخله', tool: 'تحلیل‌گر متون علمی AI', verify: 'بررسی دقیق علت شبه‌تجربی بودن طرح‌ها (نبود تصادفی‌سازی)' },
+    { id: 22, stage: 'شناسایی پیشینه فارسی و شکاف داخلی', task: 'جست‌وجو و دسته‌بندی ۲۹ مقاله فارسی و ۴ پایان‌نامه مرتبط در حوزه‌های هفت‌گانه', tool: 'دستیار جست‌وجوی فارسی AI', verify: 'علامت‌گذاری موارد نیازمند راستی‌آزمایی در سامانه ISC و گنج ایرانداک' },
+    { id: 23, stage: 'ساخت ماتریس شکاف چهارگانه', task: 'بررسی تلاقی‌های دوتایی و سه‌تایی (A×B، B×C، E×D) برای اثبات خلأ تلاقی چهارگانه', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'تأکید بر احتیاط علمی و مشروط‌کردن ادعای شکاف به مرور نظام‌مند' },
+    { id: 24, stage: 'تدوین پروتکل راستی‌آزمایی منابع', task: 'تفکیک منابع خوانده‌شده کامل از منابع استخراج‌شده از چکیده و علامت‌گذاری موارد ناقص', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'حذف یا اصلاح رفرنس‌های نامطمئن پیش از نهایی‌سازی متن' },
+    { id: 25, stage: 'استانداردسازی ارجاعات درون‌متنی و APA', task: 'یکدست‌سازی فرمت ارجاعات فارسی و انگلیسی بر اساس ویرایش هفتم APA', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'تطبیق تک‌تک ارجاعات متن با فهرست منابع پایانی' },
+    { id: 26, stage: 'طراحی دیاگرام‌های مفهومی و تحلیلی', task: 'تبدیل روابط متغیرها، قیف بیان مسئله و نگاشت پرسش–هدف به دیاگرام‌های برداری SVG', tool: 'تولید کد گرافیکی برداری AI', verify: 'بازبینی خوانایی متون فارسی، جهت فلش‌ها و دقت روابط علی/رابطه‌ای' },
+    { id: 27, stage: 'شبیه‌سازی سناریوهای فضایی پناهگاه', task: 'تولید تصاویر معماری مفهومی از آستانه‌ها، طاقچه‌ها و پناهگاه زیر پله با پالت نسکافه‌ای–صدری', tool: 'تولید تصویر معماری AI', verify: 'انتخاب تصاویر منطبق با مقیاس بدنی کودکان ۷ تا ۱۲ سال و فضای آموزشی' },
+    { id: 28, stage: 'پروتکل کدگذاری اولیه روایت کودک', task: 'طراحی چارچوب کدگذاری مضمونی پدیدارشناختی برای تحلیل گفت‌وگوها و نقاشی‌های کودکان', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'حفظ اصالت صدای کودک و پرهیز از تحمیل مقولات بزرگسالانه' },
+    { id: 29, stage: 'تدوین چارچوب اعتبارسنجی یافته‌ها', task: 'طراحی سازوکار بازبینی مشارکتی با کودک، ممیزی همکار و اشباع نظری', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'تطبیق با معیارهای روایی در پژوهش‌های کیفی معماری' },
+    { id: 30, stage: 'ترجمه و معادل‌یابی تخصصی اصطلاحات', task: 'یکدست‌سازی معادل‌هایی چون Embodied Agency، Niche Construction و Shielded Places', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'مقایسه با واژه‌نامه‌های تخصصی معماری و علوم شناختی فارسی' },
+    { id: 31, stage: 'تحلیل پتانسیل ابزارهای سنجش حرکت', task: 'بررسی کاربرد رفتارنگاری و ردیابی مسیر در ثبت نسبت ماندگاری کودک در فضاهای محصور', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'ارزیابی عملیاتی‌بودن ابزارها در حیاط و کلاس دبستان' },
+    { id: 32, stage: 'پایش کیفیت و انسجام نگارشی', task: 'ویرایش ساختاری و زبانی متون علمی برای حذف تکرارها و تقویت انسجام استدلال', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'بازخوانی نهایی توسط پژوهشگر برای حفظ لحن دقیق دانشگاهی' },
+    { id: 33, stage: 'توسعه داشبورد تعاملی ارائه پژوهش', task: 'پیاده‌سازی وب‌سایت ارائه تعاملی با قابلیت جست‌وجو، فیلتر منابع و گراف استنادی', tool: 'تولید کد وب HTML/CSS/JS', verify: 'آزمون عملکرد آفلاین و واکنش‌گرایی در مرورگرهای مختلف' },
+    { id: 34, stage: 'مستندسازی اخلاق و شفافیت AI', task: 'تدوین گزارش جامع کاربردهای هوش مصنوعی به تفکیک وظیفه و شیوه نظارت انسانی', tool: 'مدل‌های زبانی بزرگ (LLM)', verify: 'تضمین عدم جایگزینی هوش مصنوعی به جای مشاهده میدانی و تفسیر انسانی' },
+    { id: 35, stage: 'مصورسازی', task: 'تولید تصاویر مفهومی پناهگاه و دیاگرام‌های پژوهشی', tool: 'مدل تولید تصویر هوش مصنوعی', verify: 'بررسی انسانی تطابق تصاویر با مفاهیم نظری و درج برچسب مفهومی بودن' }
+  ];
+
+  function renderLitTable(filterType = 'all', query = '') {
+    const tbody = document.getElementById('litTableBody');
+    const q = query.trim().toLowerCase();
+    tbody.innerHTML = '';
+    let count = 0;
+
+    literatureData.forEach((item) => {
+      const matchType = filterType === 'all' || item.type === filterType;
+      const matchText = !q ||
+        item.author.toLowerCase().includes(q) ||
+        item.title.toLowerCase().includes(q) ||
+        item.method.toLowerCase().includes(q) ||
+        item.finding.toLowerCase().includes(q);
+
+      if (matchType && matchText) {
+        count++;
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td><strong>${count}</strong></td>
+          <td><span class="badge-type ${item.type}">${item.label}</span></td>
+          <td><strong>${item.author}</strong></td>
+          <td>${item.title}</td>
+          <td>${item.method}</td>
+          <td>${item.finding}</td>
+        `;
+        tbody.appendChild(tr);
+      }
+    });
+  }
+
+  function renderAiTable(query = '') {
+    const tbody = document.getElementById('aiTableBody');
+    const q = query.trim().toLowerCase();
+    tbody.innerHTML = '';
+
+    aiApplicationsData.forEach((item) => {
+      const match = !q ||
+        item.stage.toLowerCase().includes(q) ||
+        item.task.toLowerCase().includes(q) ||
+        item.tool.toLowerCase().includes(q) ||
+        item.verify.toLowerCase().includes(q);
+
+      if (match) {
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td><strong>${item.id}</strong></td>
+          <td><strong>${item.stage}</strong></td>
+          <td>${item.task}</td>
+          <td><span class="badge-type en">${item.tool}</span></td>
+          <td>${item.verify}</td>
+        `;
+        tbody.appendChild(tr);
+      }
+    });
+  }
+
+  // Filter buttons
+  let currentLitFilter = 'all';
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentLitFilter = btn.dataset.filter;
+      renderLitTable(currentLitFilter, document.getElementById('litSearch').value);
+    });
+  });
+
+  document.getElementById('litSearch').addEventListener('input', (e) => {
+    renderLitTable(currentLitFilter, e.target.value);
+  });
+
+  document.getElementById('aiSearch').addEventListener('input', (e) => {
+    renderAiTable(e.target.value);
+  });
+
+  // Interactive Citation Nodes
+  const nodeDetails = {
+    wenger: {
+      cluster: 'حلقه اول: نزدیک‌ترین گره به هسته پژوهش',
+      title: 'Wenger et al. (2023, 2024)',
+      desc: 'ساختن مخفیگاه را به‌مثابه «شغل دوران کودکی» و کنشی مکان‌ساز تحلیل می‌کند که پیوند مستقیمی میان عاملیت کودک، خودمختاری و خلق پناهگاه برقرار می‌سازد.',
+      gap: 'نزدیک‌ترین گره تجربی به هسته پژوهش؛ اما فاقد عدسی توپولوژیک و پدیدارشناسی بدنمند در فضای آموزشی دبستان است.'
+    },
+    segundo: {
+      cluster: 'حلقه اول: پل میان بوم‌شناسی و پدیدارشناسی بدنمند',
+      title: 'Segundo-Ortin (2020)',
+      desc: 'عاملیت بدنمند را از پیوند طرح‌واره‌های حسی–حرکتی (Enactivism) و اطلاعات ادراکی محیط (Ecological Psychology) صورت‌بندی می‌کند.',
+      gap: 'مبنای مستقیم تعریف عملیاتی عاملیت بدنمند کودک در پژوهش حاضر است.'
+    },
+    merleau: {
+      cluster: 'حلقه دوم: ستون فلسفی پدیدارشناسی بدن',
+      title: 'Merleau-Ponty (1945 / 2012)',
+      desc: 'بدن را سوژه ادراک و فضا را میدان امکان‌های عمل («می‌توانم») تعریف می‌کند و دوگانه فضای عینی و ذهنی را فرومی‌ریزد.',
+      gap: 'مبنای هستی‌شناختی پژوهش که از طریق شارحان معماری (Seamon, Hale) به فضای مدرسه پیوند می‌خورد.'
+    },
+    jelic: {
+      cluster: 'حلقه دوم: پل عصب‌فیزیولوژی و معماری انکتیو',
+      title: 'Jelić et al. (2016)',
+      desc: 'نشان می‌دهد تجربه معماری از درهم‌تنیدگی بدنمندی، انگیزش و افوردانس‌ها برمی‌خیزد.',
+      gap: 'پیونددهنده مستقیم سنت مرلوپونتی به نظریه افوردانس گیبسون در معماری.'
+    },
+    kytta: {
+      cluster: 'حلقه دوم: عملیاتی‌سازی قابلیت‌های محیط کودک',
+      title: 'Kyttä (2002, 2004)',
+      desc: 'قابلیت‌های بالفعل‌شده (Actualized Affordances) و تحرک مستقل را به‌عنوان دو معیار اصلی محیط کودک‌دوست معرفی می‌کند.',
+      gap: 'تمایز میان «گوشه طراحی‌شده در نقشه» و «پناهگاه بالفعل‌شده توسط کودک» را تبیین می‌کند.'
+    },
+    gibson: {
+      cluster: 'حلقه سوم: بنیان روان‌شناسی بوم‌شناختی',
+      title: 'Gibson (1977, 1979)',
+      desc: 'مفهوم افوردانس و نیچ بوم‌شناختی را به‌عنوان رابطه میان ویژگی‌های محیط و توانایی‌های بدن موجود زنده وضع می‌کند.',
+      gap: 'زیرساخت مفهومی پیش از کنش که بدون عاملیت بدنمند کامل نمی‌شود.'
+    },
+    hillier: {
+      cluster: 'حلقه دوم: عدسی تحلیل پیکربندی و روابط توپولوژیک',
+      title: 'Hillier (1996) — Space Syntax',
+      desc: 'روابط اتصال، مرز، آستانه، عمق دسترسی و دیدپذیری (ایزوویست) را در ساختار فضایی بناها صورت‌بندی می‌کند.',
+      gap: 'ابزار توصیف سازمان فضایی مدرسه که باید با تجربه زیسته کودک تکمیل شود.'
+    },
+    piaget: {
+      cluster: 'حلقه سوم: مبنای شناختی روابط توپولوژیک کودک',
+      title: 'Piaget & Inhelder (1956)',
+      desc: 'مجاورت، مرز، درون/بیرون، محصورشدگی و پیوستگی را نخستین مفاهیم فضایی کودک معرفی می‌کند.',
+      gap: 'در پژوهش حاضر با احتیاط انتقادی و به‌عنوان زبان تحلیل روابط فضایی به کار می‌رود.'
+    },
+    dosen: {
+      cluster: 'حلقه دوم: نقد فراتحلیلی نظریه چشم‌انداز–پناهگاه',
+      title: 'Dosen & Ostwald (2016)',
+      desc: 'فراتحلیل ۳۴ مطالعه که نشان می‌دهد شواهد کمّی پناه ناهمسان است و نمی‌توان پناهگاه را ویژگی ثابت کالبد دانست.',
+      gap: 'توجیه‌گر اصلی گذار از سنجش هندسی پناهگاه به مطالعه پدیدارشناختی آن در کودکان.'
+    },
+    appleton: {
+      cluster: 'حلقه سوم: نقطه آغاز نظریه چشم‌انداز–پناهگاه',
+      title: 'Appleton (1975)',
+      desc: 'اصل «دیدن بدون دیده شدن» را مبنای زیستی ترجیح فضاهای پناه‌دار معرفی می‌کند.',
+      gap: 'در فضاهای آموزشی کودکان از طریق آستانه‌های نیمه‌باز و کنترل دیدپذیری بازخوانی می‌شود.'
+    }
+  };
+
+  function showNodeInfo(key) {
+    const info = nodeDetails[key];
+    if (!info) return;
+    document.getElementById('nodeCluster').textContent = info.cluster;
+    document.getElementById('nodeTitle').textContent = info.title;
+    document.getElementById('nodeDesc').textContent = info.desc;
+    document.getElementById('nodeGap').textContent = info.gap;
+  }
+
+  // Initial render
+  renderLitTable();
+  renderAiTable();
+
+  // Image fallback placeholder if a file is missing
+  function handleImgError(imgEl, fileName) {
+    if (imgEl.dataset.fallbackApplied) return;
+    imgEl.dataset.fallbackApplied = '1';
+    const box = document.createElement('div');
+    box.className = 'img-placeholder-box';
+    box.innerHTML = '<strong>تصویر بارگذاری نشد (جای‌نگهدار)</strong><span>مسیر فایل: <code>assets/images/' + fileName + '</code></span>';
+    imgEl.replaceWith(box);
+  }
+
+  // Lightbox for Diagrams
+  const lightboxEl = document.getElementById('diagramLightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxCap = document.getElementById('lightboxCaption');
+
+  function openLightbox(src, caption) {
+    if (!lightboxEl) return;
+    lightboxImg.src = src;
+    lightboxImg.alt = caption || '';
+    lightboxCap.textContent = caption || '';
+    lightboxEl.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    if (!lightboxEl) return;
+    lightboxEl.classList.remove('open');
+    lightboxImg.src = '';
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && lightboxEl && lightboxEl.classList.contains('open')) {
+      closeLightbox();
+    }
+  });
+</script>
+
+<!-- Lightbox Modal -->
+<div id="diagramLightbox" class="lightbox-overlay" role="dialog" aria-modal="true" aria-label="بزرگ‌نمایی دیاگرام" onclick="if (event.target === this) closeLightbox();">
+  <div class="lightbox-dialog">
+    <button type="button" class="lightbox-close" onclick="closeLightbox()" aria-label="بستن">&times;</button>
+    <img id="lightboxImg" src="" alt="">
+    <div id="lightboxCaption" class="lightbox-caption"></div>
+  </div>
+</div>
+</body>
+</html>
